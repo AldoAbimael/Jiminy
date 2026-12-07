@@ -1,0 +1,2820 @@
+{
+  "schema_version": 1,
+  "topics": {
+    "topic.pronouns": {
+      "title": "Pronombres personales y posesivos",
+      "use": "Estas formas sustituyen a un nombre o indican a quién pertenece algo.",
+      "goals": "Distingue el sujeto, el objeto, el determinante que acompaña al nombre y el pronombre que lo sustituye.",
+      "summary": [
+        "Ubica primero el sujeto y el objeto. La misma persona puede aparecer como I o me según el papel que desempeñe.",
+        "Ante un nombre usa my, her o their. Si el nombre se sobreentiende, usa un posesivo independiente como mine, hers o theirs."
+      ],
+      "when": "Úsalos cuando la persona o cosa ya está identificada, o cuando necesitas señalar quién posee algo sin repetir su nombre."
+    },
+    "topic.be": {
+      "title": "Verbo To Be",
+      "use": "Am, is y are son las formas de be en el presente. En español suelen corresponder a ser o estar, según el contexto.",
+      "goals": "Aprende a afirmar, negar, preguntar y dar respuestas cortas con be.",
+      "summary": [
+        "Elige am, is o are según el sujeto. Para negar, añade not. Para pedir confirmación, coloca el verbo antes del sujeto.",
+        "En una respuesta breve conserva el pronombre y la forma de be. Usa be para edad, estado e identidad."
+      ],
+      "when": "Usa be para identificar, describir y ubicar personas u objetos, y para expresar la edad o un estado."
+    },
+    "topic.present-simple": {
+      "title": "Presente simple",
+      "use": "El presente simple sitúa una acción habitual o un hecho en el presente.",
+      "goals": "Forma afirmaciones, aplica la tercera persona y usa do y does en negaciones y preguntas. Después verás dónde colocar los adverbios de frecuencia.",
+      "summary": [
+        "Este tiempo expresa rutinas, estados y hechos generales. En una afirmación con he, she o it, revisa la forma de tercera persona.",
+        "En preguntas y negaciones con do o does, el verbo principal vuelve a su forma base.",
+        "En el orden neutro, coloca los adverbios de frecuencia antes de verbos ordinarios y después de be."
+      ],
+      "when": "Úsalo para contar hábitos, horarios habituales, estados que perduran y hechos generales."
+    },
+    "topic.prepositions": {
+      "title": "Preposiciones de tiempo y lugar",
+      "use": "Una preposición enlaza una hora, una fecha, un lugar o una referencia espacial con el resto de la oración.",
+      "goals": "Distingue in, on y at para hablar de tiempo y ubicación. Practica cómo describir la posición de un objeto respecto de otro.",
+      "summary": [
+        "Para tiempo, compara in September, on Saturday y at six. Memoriza por separado expresiones habituales como at night.",
+        "Para lugar, decide si describes un interior, una superficie o un punto. Escoge under, above, between o next to según la relación física."
+      ],
+      "when": "Son útiles para citar a alguien, hablar de una fecha o explicar dónde se encuentra un objeto."
+    },
+    "topic.wh-questions": {
+      "title": "Preguntas WH",
+      "use": "Estas preguntas solicitan información como una persona, un lugar, un motivo o una cantidad.",
+      "goals": "Elige la palabra interrogativa y ordena la pregunta según el verbo y la función de lo que buscas.",
+      "summary": [
+        "Elige el interrogativo a partir de la información que buscas: lugar, persona, motivo, cantidad u otro dato.",
+        "Adelanta la forma de be cuando corresponda. Con verbos ordinarios, usa do o does en preguntas directas de objeto del presente simple. En una pregunta neutra por el sujeto como Who calls?, el verbo sigue al interrogativo."
+      ],
+      "when": "Úsalas al pedir una información concreta, como una dirección, un precio, una persona o un motivo."
+    },
+    "topic.quantifiers": {
+      "title": "Some, any, no y every",
+      "use": "Estas palabras indican cantidad, ausencia, libre elección o el conjunto de los miembros de un grupo.",
+      "goals": "Elige el cuantificador según lo que quieres decir y reconoce sus compuestos de persona, cosa y lugar.",
+      "summary": [
+        "Some suele introducir una cantidad imprecisa. Any aparece en preguntas neutrales, negaciones y ciertos enunciados de libre elección.",
+        "No marca ausencia sin añadir not en el patrón estudiado. Every recorre todos los miembros con un sustantivo singular.",
+        "Los compuestos añaden la idea de persona, cosa o lugar. Comprueba la concordancia si uno de persona o cosa es el sujeto."
+      ],
+      "when": "Úsalos para hablar de una cantidad sin precisar, hacer ofrecimientos, expresar ausencia o referirte a un grupo completo."
+    }
+  },
+  "concepts": {
+    "concept.simple-uses": {
+      "title": "Estructura afirmativa",
+      "structure": [
+        [
+          "subject",
+          "Sujeto"
+        ],
+        [
+          "verb",
+          "Verbo conjugado"
+        ],
+        [
+          "complement",
+          "Complemento, si hace falta"
+        ]
+      ],
+      "examples": {
+        "We water the plants every Tuesday.": [
+          [
+            "subject",
+            "We"
+          ],
+          [
+            "verb",
+            " water"
+          ],
+          [
+            "complement",
+            " the plants every Tuesday."
+          ]
+        ],
+        "Salt dissolves in water.": [
+          [
+            "unmarked",
+            "Salt "
+          ],
+          [
+            "verb",
+            "dissolves"
+          ],
+          [
+            "unmarked",
+            " in water."
+          ]
+        ]
+      },
+      "teaching": {
+        "how": "Decide si describes una rutina, un estado habitual o un hecho general. Para una rutina puedes añadir cuándo se repite. Para hechos generales suele bastar la oración.",
+        "why": "El tiempo verbal describe el patrón general, aunque en el momento de hablar no se esté realizando esa acción.",
+        "tip": "Pregunta si la frase responde a «qué ocurre habitualmente» antes de escoger la forma.",
+        "spanish": "«Los domingos» y on Sundays cumplen la misma función, aunque el inglés emplea la preposición on."
+      },
+      "extra_examples": [
+        {
+          "en": "We sort our recycling on Sundays.",
+          "es": "Separamos los materiales reciclables los domingos.",
+          "segments": [
+            [
+              "subject",
+              "We"
+            ],
+            [
+              "verb",
+              " sort"
+            ],
+            [
+              "complement",
+              " our recycling on Sundays."
+            ]
+          ],
+          "note": "On Sundays sitúa un hábito que se repite."
+        }
+      ]
+    },
+    "concept.simple-third-person": {
+      "table": {
+        "title": "Conjugación de tercera persona",
+        "headers": [
+          "Verbo base",
+          "Con he, she, it"
+        ],
+        "rows": [
+          [
+            "read",
+            "reads"
+          ],
+          [
+            "play",
+            "plays"
+          ],
+          [
+            "watch",
+            "watches"
+          ],
+          [
+            "fix",
+            "fixes"
+          ],
+          [
+            "study",
+            "studies"
+          ],
+          [
+            "have",
+            "has"
+          ],
+          [
+            "do",
+            "does"
+          ],
+          [
+            "go",
+            "goes"
+          ]
+        ]
+      },
+      "examples": {
+        "The guide studies new routes.": [
+          [
+            "subject",
+            "The guide"
+          ],
+          [
+            "verb",
+            " studies"
+          ],
+          [
+            "complement",
+            " new routes."
+          ]
+        ],
+        "Mara goes by train.": [
+          [
+            "unmarked",
+            "Mara "
+          ],
+          [
+            "verb",
+            "goes"
+          ],
+          [
+            "unmarked",
+            " by train."
+          ]
+        ],
+        "My neighbor has a small workshop.": [
+          [
+            "unmarked",
+            "My neighbor "
+          ],
+          [
+            "verb",
+            "has"
+          ],
+          [
+            "unmarked",
+            " a small workshop."
+          ]
+        ]
+      },
+      "teaching": {
+        "how": "Identifica si el sujeto equivale a he, she o it. En una afirmación elige la forma de tercera persona: añade -s en la mayoría de los casos, y presta atención a terminaciones y formas irregulares.",
+        "why": "La terminación indica concordancia entre el sujeto singular y el verbo. Los sujetos plurales y I o you utilizan la forma base.",
+        "tip": "Comprueba qué precede a la y. Study cambia a studies y enjoy conserva la y y añade -s.",
+        "spanish": "El español cambia el verbo en varias personas. En el presente simple inglés, el cambio habitual del verbo ordinario se concentra en la tercera persona del singular."
+      },
+      "extra_examples": [
+        {
+          "en": "The mechanic fixes our bikes on Fridays.",
+          "es": "El mecánico arregla nuestras bicicletas los viernes.",
+          "segments": [
+            [
+              "subject",
+              "The mechanic"
+            ],
+            [
+              "verb",
+              " fixes"
+            ],
+            [
+              "complement",
+              " our bikes on Fridays."
+            ]
+          ],
+          "note": "Fix acaba en -x. La forma afirmativa es fixes."
+        }
+      ]
+    },
+    "concept.simple-negation": {
+      "title": "Estructura negativa",
+      "structure": [
+        [
+          "subject",
+          "Sujeto"
+        ],
+        [
+          "auxiliary",
+          "don't / doesn't"
+        ],
+        [
+          "verb",
+          "Verbo base"
+        ],
+        [
+          "complement",
+          "Complemento, si hace falta"
+        ]
+      ],
+      "examples": {
+        "We don't print tickets at the door.": [
+          [
+            "subject",
+            "We"
+          ],
+          [
+            "auxiliary",
+            " don't"
+          ],
+          [
+            "verb",
+            " print"
+          ],
+          [
+            "complement",
+            " tickets at the door."
+          ]
+        ],
+        "The café doesn't open on Mondays.": [
+          [
+            "subject",
+            "The café"
+          ],
+          [
+            "auxiliary",
+            " doesn't"
+          ],
+          [
+            "verb",
+            " open"
+          ],
+          [
+            "complement",
+            " on Mondays."
+          ]
+        ]
+      },
+      "teaching": {
+        "how": "Escribe el sujeto, elige don't o doesn't según corresponda y deja el verbo de la acción en su forma base. Conserva después los complementos de la frase.",
+        "why": "La negación va en el auxiliar. Doesn't ya indica la tercera persona, incluso cuando la afirmación original llevaba has o goes.",
+        "tip": "Compara has con doesn't have y goes con doesn't go.",
+        "spanish": "«No vende» se compone de dos palabras en español. En inglés la negación de un verbo ordinario necesita don't o doesn't."
+      },
+      "extra_examples": [
+        {
+          "en": "The bakery doesn't sell rolls on Mondays.",
+          "es": "La panadería no vende panecillos los lunes.",
+          "segments": [
+            [
+              "subject",
+              "The bakery"
+            ],
+            [
+              "auxiliary",
+              " doesn't"
+            ],
+            [
+              "verb",
+              " sell"
+            ],
+            [
+              "complement",
+              " rolls on Mondays."
+            ]
+          ]
+        }
+      ]
+    },
+    "concept.simple-questions": {
+      "title": "Estructura interrogativa",
+      "structure": [
+        [
+          "auxiliary",
+          "Do / Does"
+        ],
+        [
+          "subject",
+          "Sujeto"
+        ],
+        [
+          "verb",
+          "Verbo base"
+        ],
+        [
+          "complement",
+          "Complemento, si hace falta"
+        ],
+        [
+          "punctuation",
+          "?"
+        ]
+      ],
+      "examples": {
+        "Does the shuttle stop here? Yes, it does.": [
+          [
+            "auxiliary",
+            "Does"
+          ],
+          [
+            "subject",
+            " the shuttle"
+          ],
+          [
+            "verb",
+            " stop"
+          ],
+          [
+            "complement",
+            " here?"
+          ],
+          [
+            "unmarked",
+            " Yes, it does."
+          ]
+        ],
+        "Do they rehearse on Tuesdays? No, they don't.": [
+          [
+            "auxiliary",
+            "Do"
+          ],
+          [
+            "unmarked",
+            " they rehearse on Tuesdays? No, they don't."
+          ]
+        ]
+      },
+      "teaching": {
+        "how": "Identifica el sujeto. Para preguntar por una rutina, abre con do o does, escribe el sujeto y añade el verbo principal en su forma base, es decir, sin to y sin terminación de tercera persona.",
+        "why": "Does es un auxiliar: organiza la pregunta y ya indica que el sujeto es he, she, it o un singular equivalente. El verbo principal aporta el significado de la acción.",
+        "tip": "Después de does, lee el verbo como aparece en el diccionario: call, study, work.",
+        "spanish": "El español suele marcar la pregunta con la entonación. En una pregunta directa neutra, el inglés exige además la estructura correspondiente."
+      },
+      "extra_examples": [
+        {
+          "en": "Does Nora repair bikes here?",
+          "es": "¿Nora repara bicicletas aquí?",
+          "segments": [
+            [
+              "auxiliary",
+              "Does"
+            ],
+            [
+              "subject",
+              " Nora"
+            ],
+            [
+              "verb",
+              " repair"
+            ],
+            [
+              "complement",
+              " bikes here?"
+            ]
+          ],
+          "note": "Nora es un sujeto singular. La concordancia está en does."
+        }
+      ],
+      "comparisons": [
+        {
+          "title": "Por qué desaparece la -s con does",
+          "takeaway": "Studies concuerda con Mina en la afirmación. En las otras dos frases esa concordancia pasa a does, y study queda en su forma base.",
+          "stages": [
+            {
+              "label": "Afirmativa",
+              "example": {
+                "en": "Mina studies design.",
+                "es": "Mina estudia diseño.",
+                "segments": [
+                  [
+                    "subject",
+                    "Mina"
+                  ],
+                  [
+                    "verb",
+                    " studies"
+                  ],
+                  [
+                    "complement",
+                    " design."
+                  ]
+                ]
+              }
+            },
+            {
+              "label": "Negativa",
+              "example": {
+                "en": "Mina doesn't study design.",
+                "es": "Mina no estudia diseño.",
+                "segments": [
+                  [
+                    "subject",
+                    "Mina"
+                  ],
+                  [
+                    "auxiliary",
+                    " doesn't"
+                  ],
+                  [
+                    "verb",
+                    " study"
+                  ],
+                  [
+                    "complement",
+                    " design."
+                  ]
+                ]
+              }
+            },
+            {
+              "label": "Interrogativa",
+              "example": {
+                "en": "Does Mina study design?",
+                "es": "¿Mina estudia diseño?",
+                "segments": [
+                  [
+                    "auxiliary",
+                    "Does"
+                  ],
+                  [
+                    "subject",
+                    " Mina"
+                  ],
+                  [
+                    "verb",
+                    " study"
+                  ],
+                  [
+                    "complement",
+                    " design?"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "concept.pronouns-subject": {
+      "table": {
+        "title": "Cuatro formas según la función",
+        "headers": [
+          "Sujeto",
+          "Objeto",
+          "Determinante posesivo",
+          "Pronombre posesivo"
+        ],
+        "rows": [
+          [
+            "I",
+            "me",
+            "my",
+            "mine"
+          ],
+          [
+            "you",
+            "you",
+            "your",
+            "yours"
+          ],
+          [
+            "he",
+            "him",
+            "his",
+            "his"
+          ],
+          [
+            "she",
+            "her",
+            "her",
+            "hers"
+          ],
+          [
+            "it",
+            "it",
+            "its",
+            "—"
+          ],
+          [
+            "we",
+            "us",
+            "our",
+            "ours"
+          ],
+          [
+            "they",
+            "them",
+            "their",
+            "theirs"
+          ]
+        ],
+        "note": "You puede referirse a una o varias personas. El guion indica que it no tiene un pronombre posesivo independiente de uso habitual."
+      },
+      "table_rules": [
+        "dd8b30aee6d45494be302e398d46db882571fe3de47ba1c89c3c3e1be6890ad7",
+        "f415400a06a4cabb23651bdc985a25fa97f3498e4d15d040e160e27ad6095d2b"
+      ],
+      "teaching": {
+        "how": "Encuentra de quién habla la oración. Si habla de ti, usa I. Si habla de una persona ya identificada, elige la forma que corresponda, como she o he. El sujeto normalmente va antes del verbo en una afirmación.",
+        "why": "El inglés suele expresar el sujeto, aunque quien escucha ya sepa de quién hablas. It también ocupa esa posición en frases de tiempo o clima.",
+        "tip": "Conjuga después de identificar el sujeto y escribe I siempre en mayúscula.",
+        "spanish": "En español podemos decir «Vivo cerca» o «Llueve» sin un sujeto escrito. Las frases inglesas correspondientes llevan I o it."
+      },
+      "extra_examples": [
+        {
+          "en": "It rains in the hills in June.",
+          "es": "En junio llueve en las colinas.",
+          "segments": [
+            [
+              "subject",
+              "It"
+            ],
+            [
+              "verb",
+              " rains"
+            ],
+            [
+              "unmarked",
+              " in the hills in June."
+            ]
+          ],
+          "note": "It es un sujeto gramatical. Aquí no representa a una persona ni se traduce como «ello»."
+        }
+      ],
+      "examples": {
+        "Eva and I work on Saturdays. We share a ride.": [
+          [
+            "subject",
+            "Eva and I"
+          ],
+          [
+            "unmarked",
+            " work on Saturdays. We share a ride."
+          ]
+        ],
+        "The screen is dark. It needs power.": [
+          [
+            "unmarked",
+            "The screen is dark. "
+          ],
+          [
+            "subject",
+            "It"
+          ],
+          [
+            "unmarked",
+            " needs power."
+          ]
+        ]
+      }
+    },
+    "concept.be-affirmative": {
+      "structure": [
+        [
+          "subject",
+          "Sujeto"
+        ],
+        [
+          "verb",
+          "am / is / are"
+        ],
+        [
+          "complement",
+          "Complemento"
+        ]
+      ],
+      "examples": {
+        "My cousin is sixteen.": [
+          [
+            "subject",
+            "My cousin"
+          ],
+          [
+            "verb",
+            " is"
+          ],
+          [
+            "complement",
+            " sixteen."
+          ]
+        ],
+        "I'm an electrician.": [
+          [
+            "target",
+            "I'm"
+          ],
+          [
+            "unmarked",
+            " an electrician."
+          ]
+        ],
+        "The tools are in the van.": [
+          [
+            "unmarked",
+            "The tools "
+          ],
+          [
+            "verb",
+            "are"
+          ],
+          [
+            "unmarked",
+            " in the van."
+          ]
+        ]
+      },
+      "table": {
+        "title": "Formas de be en presente",
+        "headers": [
+          "Sujeto",
+          "Forma completa",
+          "Contracción habitual"
+        ],
+        "rows": [
+          [
+            "I",
+            "am",
+            "I'm"
+          ],
+          [
+            "he · she · it",
+            "is",
+            "he's · she's · it's"
+          ],
+          [
+            "you · we · they",
+            "are",
+            "you're · we're · they're"
+          ]
+        ],
+        "note": "En preguntas directas adelanta am, is o are. Para negar añade not."
+      },
+      "teaching": {
+        "how": "Escribe el sujeto, elige am, is o are y añade información: una profesión, la edad, un estado o un lugar.",
+        "why": "Be enlaza el sujeto con una descripción o ubicación. Su forma cambia con el sujeto aunque, en español, lo traduzcamos con varios verbos.",
+        "tip": "Aprende las parejas I am, he/she/it is, you/we/they are.",
+        "spanish": "Para expresar la edad, decimos «tengo» en español. En inglés usamos be seguido de la edad."
+      },
+      "extra_examples": [
+        {
+          "en": "I am nineteen.",
+          "es": "Tengo diecinueve años.",
+          "segments": [
+            [
+              "subject",
+              "I"
+            ],
+            [
+              "verb",
+              " am"
+            ],
+            [
+              "complement",
+              " nineteen."
+            ]
+          ],
+          "note": "Para indicar la edad se usa be. Years old puede quedar implícito."
+        }
+      ]
+    },
+    "concept.be-negative": {
+      "structure": [
+        [
+          "subject",
+          "Sujeto"
+        ],
+        [
+          "verb",
+          "am / is / are"
+        ],
+        [
+          "unmarked",
+          "not"
+        ],
+        [
+          "complement",
+          "Complemento"
+        ]
+      ],
+      "examples": {
+        "The spare keys aren't in the drawer.": [
+          [
+            "subject",
+            "The spare keys"
+          ],
+          [
+            "verb",
+            " aren't"
+          ],
+          [
+            "complement",
+            " in the drawer."
+          ]
+        ],
+        "I'm not hungry now.": [
+          [
+            "target",
+            "I'm not"
+          ],
+          [
+            "unmarked",
+            " hungry now."
+          ]
+        ]
+      },
+      "teaching": {
+        "how": "Primero elige la forma afirmativa de be y luego pon not. Puedes unir is o are con not, o contraer el sujeto con be cuando la combinación lo permita.",
+        "why": "Aquí el verbo be ya permite negar la frase directamente. Las contracciones son versiones de la misma estructura.",
+        "tip": "Con I, recuerda I'm not. Con she, existen she isn't y she's not.",
+        "spanish": "«No está» pone la negación antes del verbo. El inglés pone not después de la forma de be."
+      },
+      "extra_examples": [
+        {
+          "en": "The office isn't open yet.",
+          "es": "La oficina todavía no está abierta.",
+          "segments": [
+            [
+              "subject",
+              "The office"
+            ],
+            [
+              "verb",
+              " isn't"
+            ],
+            [
+              "complement",
+              " open yet."
+            ]
+          ],
+          "note": "Isn't equivale a is not. Aún no ha abierto."
+        }
+      ]
+    },
+    "concept.be-question": {
+      "structure": [
+        [
+          "verb",
+          "Am / Is / Are"
+        ],
+        [
+          "subject",
+          "Sujeto"
+        ],
+        [
+          "complement",
+          "Complemento"
+        ],
+        [
+          "punctuation",
+          "?"
+        ]
+      ],
+      "examples": {
+        "Are your cousins at the station?": [
+          [
+            "verb",
+            "Are"
+          ],
+          [
+            "subject",
+            " your cousins"
+          ],
+          [
+            "complement",
+            " at the station?"
+          ]
+        ],
+        "How old is your niece?": [
+          [
+            "unmarked",
+            "How old "
+          ],
+          [
+            "verb",
+            "is"
+          ],
+          [
+            "unmarked",
+            " your niece?"
+          ]
+        ]
+      },
+      "teaching": {
+        "how": "Localiza am, is o are en la afirmación y pon esa forma delante del sujeto. Si preguntas por un lugar o un estado con una palabra interrogativa, colócala al inicio.",
+        "why": "Invertir el orden señala que se pide confirmación. El sujeto sigue decidiendo qué forma de be usar.",
+        "tip": "Transforma These seats are free en Are these seats free? moviendo solo are.",
+        "spanish": "En español el orden puede coincidir con el de una afirmación. En esta pregunta inglesa, be va antes del sujeto."
+      },
+      "extra_examples": [
+        {
+          "en": "Is the lift out of service?",
+          "es": "¿Está fuera de servicio el elevador?",
+          "segments": [
+            [
+              "verb",
+              "Is"
+            ],
+            [
+              "subject",
+              " the lift"
+            ],
+            [
+              "complement",
+              " out of service?"
+            ]
+          ]
+        }
+      ]
+    },
+    "concept.prep-time-calendar": {
+      "table": {
+        "title": "Calendario y reloj",
+        "headers": [
+          "Preposición",
+          "Referencia",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "in",
+            "Mes, estación, año o parte del día",
+            "in the afternoon"
+          ],
+          [
+            "on",
+            "Día, fecha o parte de un día concreto",
+            "on Friday afternoon"
+          ],
+          [
+            "at",
+            "Hora o punto del día",
+            "at noon"
+          ]
+        ]
+      },
+      "diagrams": [
+        {
+          "title": "De un periodo a una hora",
+          "kind": "time",
+          "note": "Usa la escala como pista para estos ejemplos. Hay expresiones fijas como at night y casos compuestos como on Friday morning.",
+          "panels": [
+            {
+              "scene": "period",
+              "label": "in · periodo",
+              "detail": "in September · dentro de un mes"
+            },
+            {
+              "scene": "date",
+              "label": "on · día o fecha",
+              "detail": "on 18 May · un día del calendario"
+            },
+            {
+              "scene": "clock",
+              "label": "at · hora",
+              "detail": "at three o’clock · un punto del reloj"
+            }
+          ]
+        }
+      ],
+      "teaching": {
+        "how": "Identifica si hablas de un periodo amplio o de un día concreto. Elige in para meses, años o partes generales del día y on para días y fechas.",
+        "why": "La elección cambia cuando precisas un día. In the morning describe la parte del día en general, mientras que on Friday morning combina esa parte con un viernes.",
+        "tip": "Subraya el dato más específico. Si es un día o fecha, normalmente manda on.",
+        "spanish": "En castellano decimos «el sábado» y «en mayo». El inglés distingue on Saturday e in May."
+      },
+      "extra_examples": [
+        {
+          "en": "The science fair opens on Saturday morning.",
+          "es": "La feria de ciencias abre el sábado por la mañana.",
+          "segments": [
+            [
+              "unmarked",
+              "The science fair opens "
+            ],
+            [
+              "target",
+              "on Saturday morning"
+            ],
+            [
+              "unmarked",
+              "."
+            ]
+          ],
+          "note": "Saturday convierte morning en la mañana de un día concreto."
+        }
+      ],
+      "examples": {
+        "We book the cabin in October.": [
+          [
+            "unmarked",
+            "We book the cabin "
+          ],
+          [
+            "target",
+            "in October"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ],
+        "The next rehearsal is on 6 June.": [
+          [
+            "unmarked",
+            "The next rehearsal is "
+          ],
+          [
+            "target",
+            "on 6 June"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ]
+      }
+    },
+    "concept.prep-place-point": {
+      "table": {
+        "title": "Tres maneras de ubicar algo",
+        "headers": [
+          "Preposición",
+          "Qué indica",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "in",
+            "Interior o zona",
+            "in the drawer"
+          ],
+          [
+            "on",
+            "Superficie con contacto",
+            "on the wall"
+          ],
+          [
+            "at",
+            "Punto de referencia",
+            "at the entrance"
+          ]
+        ]
+      },
+      "teaching": {
+        "how": "Imagina el lugar como un interior o zona, una superficie o un punto de encuentro. Según lo que quieres destacar, elige in, on o at.",
+        "why": "Un mismo lugar admite distintas perspectivas. In the station destaca el interior de la estación y at the station la presenta como lugar de cita.",
+        "tip": "Para decidir, pregúntate si hablas del interior, de una superficie o de un lugar como punto de referencia.",
+        "spanish": "En español «en» cubre muchas ubicaciones. No elijas siempre in al traducirlo."
+      },
+      "extra_examples": [
+        {
+          "en": "I'll wait at the station, inside the main hall.",
+          "es": "Te esperaré en la estación, dentro del vestíbulo principal.",
+          "segments": [
+            [
+              "unmarked",
+              "I'll wait "
+            ],
+            [
+              "target",
+              "at the station"
+            ],
+            [
+              "unmarked",
+              ", "
+            ],
+            [
+              "target",
+              "inside the main hall"
+            ],
+            [
+              "unmarked",
+              "."
+            ]
+          ],
+          "note": "La primera parte identifica el lugar de cita y la segunda concreta dónde se encuentra la persona."
+        }
+      ],
+      "examples": {
+        "The receipt is in the folder.": [
+          [
+            "unmarked",
+            "The receipt is "
+          ],
+          [
+            "target",
+            "in the folder"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ],
+        "The map is on the wall.": [
+          [
+            "unmarked",
+            "The map is "
+          ],
+          [
+            "target",
+            "on the wall"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ],
+        "Meet me at the fountain.": [
+          [
+            "unmarked",
+            "Meet me "
+          ],
+          [
+            "target",
+            "at the fountain"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ]
+      }
+    },
+    "concept.wh-information": {
+      "structure": [
+        [
+          "unmarked",
+          "Palabra interrogativa"
+        ],
+        [
+          "auxiliary",
+          "do / does"
+        ],
+        [
+          "subject",
+          "Sujeto"
+        ],
+        [
+          "verb",
+          "Verbo base"
+        ],
+        [
+          "complement",
+          "Resto, si hace falta"
+        ],
+        [
+          "punctuation",
+          "?"
+        ]
+      ],
+      "examples": {
+        "Where does the path end?": [
+          [
+            "unmarked",
+            "Where"
+          ],
+          [
+            "auxiliary",
+            " does"
+          ],
+          [
+            "subject",
+            " the path"
+          ],
+          [
+            "verb",
+            " end?"
+          ]
+        ],
+        "Why do you carry a flashlight?": [
+          [
+            "target",
+            "Why"
+          ],
+          [
+            "unmarked",
+            " do you carry a flashlight?"
+          ]
+        ],
+        "When does the studio close?": [
+          [
+            "target",
+            "When"
+          ],
+          [
+            "unmarked",
+            " does the studio close?"
+          ]
+        ]
+      },
+      "teaching": {
+        "how": "Decide qué dato falta: what para una cosa o información, where para lugar, when para tiempo y why para motivo. Después escoge la estructura correspondiente al verbo.",
+        "why": "La primera palabra anuncia qué tipo de respuesta esperas. Una pregunta con why se contesta con un motivo, con frecuencia expresado con because.",
+        "tip": "Imagina primero una respuesta corta. «En el edificio B» pide where y «el martes» pide when.",
+        "spanish": "La traducción de what puede ser «qué» o «cuál». Elige la forma inglesa por el dato que pides."
+      },
+      "extra_examples": [
+        {
+          "en": "Why does the printer stop here?",
+          "es": "¿Por qué se detiene aquí la impresora?",
+          "segments": [
+            [
+              "target",
+              "Why"
+            ],
+            [
+              "auxiliary",
+              " does"
+            ],
+            [
+              "subject",
+              " the printer"
+            ],
+            [
+              "verb",
+              " stop"
+            ],
+            [
+              "complement",
+              " here?"
+            ]
+          ]
+        }
+      ],
+      "table": {
+        "title": "Qué dato pide cada interrogativo",
+        "headers": [
+          "Interrogativo",
+          "Información esperada",
+          "Respuesta posible"
+        ],
+        "rows": [
+          [
+            "what",
+            "una cosa o un dato",
+            "a spare cable"
+          ],
+          [
+            "where",
+            "un lugar",
+            "in the workshop"
+          ],
+          [
+            "when",
+            "un momento",
+            "on Thursday"
+          ],
+          [
+            "who",
+            "una persona",
+            "our new guide"
+          ],
+          [
+            "why",
+            "un motivo",
+            "because it's raining"
+          ],
+          [
+            "how",
+            "una manera",
+            "by tram"
+          ]
+        ],
+        "note": "Las respuestas son ilustrativas. How también se combina con palabras como many, much, often y long."
+      }
+    },
+    "concept.wh-how": {
+      "table": {
+        "title": "Preguntar con how",
+        "headers": [
+          "Expresión",
+          "Información"
+        ],
+        "rows": [
+          [
+            "how",
+            "Modo"
+          ],
+          [
+            "how many",
+            "Cantidad contable"
+          ],
+          [
+            "how much",
+            "Cantidad no contable o precio"
+          ],
+          [
+            "how often",
+            "Frecuencia"
+          ],
+          [
+            "how long",
+            "Duración o longitud"
+          ]
+        ]
+      },
+      "teaching": {
+        "how": "Usa how para la manera. Si necesitas cantidad, pregúntate si se cuentan unidades: how many para nombres contables plurales y how much para cantidades no contables o precios.",
+        "why": "La palabra que acompaña a how orienta la respuesta. Often pide frecuencia y long pide duración o longitud según el contexto.",
+        "tip": "Comprueba la unidad que esperas: tickets es un número, time puede ser una duración.",
+        "spanish": "«Cuánto» no distingue por sí solo todas estas preguntas. Mira si pides una cantidad, un precio o una duración."
+      },
+      "extra_examples": [
+        {
+          "en": "How many tickets do you need for tonight?",
+          "es": "¿Cuántos boletos necesitas para esta noche?",
+          "segments": [
+            [
+              "target",
+              "How many tickets"
+            ],
+            [
+              "auxiliary",
+              " do"
+            ],
+            [
+              "subject",
+              " you"
+            ],
+            [
+              "verb",
+              " need"
+            ],
+            [
+              "unmarked",
+              " for tonight?"
+            ]
+          ],
+          "note": "Tickets se cuenta por unidades. Por eso usamos how many."
+        }
+      ],
+      "examples": {
+        "How do you get to campus?": [
+          [
+            "target",
+            "How"
+          ],
+          [
+            "unmarked",
+            " do you get to campus?"
+          ]
+        ],
+        "How much flour do we need?": [
+          [
+            "target",
+            "How much flour"
+          ],
+          [
+            "unmarked",
+            " do we need?"
+          ]
+        ],
+        "How often do you check the mailbox?": [
+          [
+            "target",
+            "How often"
+          ],
+          [
+            "unmarked",
+            " do you check the mailbox?"
+          ]
+        ],
+        "How long does the repair take?": [
+          [
+            "target",
+            "How long"
+          ],
+          [
+            "unmarked",
+            " does the repair take?"
+          ]
+        ]
+      }
+    },
+    "concept.wh-subject-object": {
+      "table": {
+        "title": "¿Quién realiza la acción?",
+        "headers": [
+          "Función de who",
+          "Pregunta",
+          "Quién realiza la acción"
+        ],
+        "rows": [
+          [
+            "Sujeto",
+            "Who calls Leo?",
+            "La persona que buscamos."
+          ],
+          [
+            "Objeto",
+            "Who does Leo call?",
+            "Leo."
+          ]
+        ]
+      },
+      "teaching": {
+        "how": "Busca quién realiza la acción en una respuesta probable. Si es la información desconocida, who ocupa el lugar de sujeto. Si ya conoces al sujeto y preguntas por quien recibe la acción, usa do o does con un verbo ordinario.",
+        "why": "En Who opens the store? falta el actor. En Who does Nora call? Nora está escrita como sujeto y falta la persona a quien llama.",
+        "tip": "Escribe una respuesta completa y sustituye solo la parte que quieres preguntar.",
+        "spanish": "En castellano «quién» y «a quién» ya orientan la función. En estas frases inglesas, fíjate en el orden y en la presencia de does."
+      },
+      "extra_examples": [
+        {
+          "en": "Who does Leo invite to rehearsal?",
+          "es": "¿A quién invita Leo al ensayo?",
+          "segments": [
+            [
+              "target",
+              "Who"
+            ],
+            [
+              "auxiliary",
+              " does"
+            ],
+            [
+              "subject",
+              " Leo"
+            ],
+            [
+              "verb",
+              " invite"
+            ],
+            [
+              "unmarked",
+              " to rehearsal?"
+            ]
+          ],
+          "note": "Leo realiza la acción. Who pregunta por la persona invitada."
+        }
+      ],
+      "comparisons": [
+        {
+          "title": "Dónde falta la persona",
+          "takeaway": "La primera pregunta reemplaza al sujeto en una afirmación neutra. La segunda conserva a Nora como sujeto y pregunta por el objeto.",
+          "stages": [
+            {
+              "label": "Falta el sujeto",
+              "example": {
+                "en": "Who calls Nora after lunch?",
+                "es": "¿Quién llama a Nora después de comer?",
+                "segments": [
+                  [
+                    "subject",
+                    "Who"
+                  ],
+                  [
+                    "verb",
+                    " calls"
+                  ],
+                  [
+                    "complement",
+                    " Nora after lunch?"
+                  ]
+                ]
+              }
+            },
+            {
+              "label": "Falta el objeto",
+              "example": {
+                "en": "Who does Nora call after lunch?",
+                "es": "¿A quién llama Nora después de comer?",
+                "segments": [
+                  [
+                    "complement",
+                    "Who"
+                  ],
+                  [
+                    "auxiliary",
+                    " does"
+                  ],
+                  [
+                    "subject",
+                    " Nora"
+                  ],
+                  [
+                    "verb",
+                    " call"
+                  ],
+                  [
+                    "unmarked",
+                    " after lunch?"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "examples": {
+        "Who checks the instruments?": [
+          [
+            "subject",
+            "Who"
+          ],
+          [
+            "unmarked",
+            " checks the instruments?"
+          ]
+        ],
+        "Who does Sara call after work?": [
+          [
+            "complement",
+            "Who"
+          ],
+          [
+            "unmarked",
+            " does Sara call after work?"
+          ]
+        ]
+      }
+    },
+    "concept.quant-no": {
+      "table": {
+        "title": "Dos formas de expresar ausencia",
+        "headers": [
+          "Forma",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "Verbo sin not + no",
+            "The kiosk has no change."
+          ],
+          [
+            "Verbo con not + any",
+            "The kiosk doesn’t have any change."
+          ]
+        ]
+      },
+      "teaching": {
+        "how": "Elige entre un verbo sin not seguido de no y un verbo con not seguido de any. En ambos casos la ausencia afecta al nombre.",
+        "why": "No incorpora el sentido negativo al grupo del nombre. Con not any, lo aporta not y any acompaña al nombre.",
+        "tip": "Para expresar una sola negación, revisa que no hayas escrito a la vez not y no.",
+        "spanish": "«No queda ningún asiento» contiene marcas negativas compatibles en español. La oración inglesa equivalente usa una sola negación."
+      },
+      "extra_examples": [
+        {
+          "en": "There are no seats left near the window.",
+          "es": "Ya no quedan asientos cerca de la ventana.",
+          "segments": [
+            [
+              "unmarked",
+              "There are "
+            ],
+            [
+              "target",
+              "no seats left"
+            ],
+            [
+              "unmarked",
+              " near the window."
+            ]
+          ],
+          "note": "No expresa ausencia y are conserva su forma afirmativa."
+        }
+      ],
+      "examples": {
+        "The kiosk has no change.": [
+          [
+            "unmarked",
+            "The kiosk has "
+          ],
+          [
+            "target",
+            "no change"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ],
+        "The kiosk doesn’t have any change.": [
+          [
+            "unmarked",
+            "The kiosk doesn’t have "
+          ],
+          [
+            "target",
+            "any change"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ]
+      }
+    },
+    "concept.quant-indefinite": {
+      "table": {
+        "title": "Compuestos por tipo de referencia",
+        "headers": [
+          "Inicio",
+          "Persona",
+          "Cosa",
+          "Lugar"
+        ],
+        "rows": [
+          [
+            "some",
+            "someone / somebody",
+            "something",
+            "somewhere"
+          ],
+          [
+            "any",
+            "anyone / anybody",
+            "anything",
+            "anywhere"
+          ],
+          [
+            "no",
+            "no one / nobody",
+            "nothing",
+            "nowhere"
+          ],
+          [
+            "every",
+            "everyone / everybody",
+            "everything",
+            "everywhere"
+          ]
+        ]
+      },
+      "teaching": {
+        "how": "Elige el principio según el sentido y la terminación según lo que buscas: -one o -body para personas, -thing para cosas y -where para lugares.",
+        "why": "Los compuestos de persona y cosa que son sujetos llevan el verbo en singular. Los de lugar suelen responder preguntas con where.",
+        "tip": "Escribe no one en dos palabras. Compara Someone is waiting con The keys are somewhere upstairs.",
+        "spanish": "En español es natural «No veo a nadie». En inglés estándar puedes decir I don't see anyone o I see nobody."
+      },
+      "extra_examples": [
+        {
+          "en": "Nobody knows where the spare cable is.",
+          "es": "Nadie sabe dónde está el cable de repuesto.",
+          "segments": [
+            [
+              "subject",
+              "Nobody"
+            ],
+            [
+              "verb",
+              " knows"
+            ],
+            [
+              "unmarked",
+              " where the spare cable is."
+            ]
+          ],
+          "note": "Nobody es un sujeto de sentido negativo que lleva knows en singular."
+        }
+      ],
+      "examples": {
+        "Someone left an umbrella at the desk.": [
+          [
+            "subject",
+            "Someone"
+          ],
+          [
+            "unmarked",
+            " left an umbrella at the desk."
+          ]
+        ],
+        "Is anybody in the rehearsal room?": [
+          [
+            "unmarked",
+            "Is "
+          ],
+          [
+            "target",
+            "anybody"
+          ],
+          [
+            "unmarked",
+            " in the rehearsal room?"
+          ]
+        ],
+        "We found nothing in the drawer.": [
+          [
+            "unmarked",
+            "We found "
+          ],
+          [
+            "target",
+            "nothing"
+          ],
+          [
+            "unmarked",
+            " in the drawer."
+          ]
+        ],
+        "We looked everywhere for the ticket.": [
+          [
+            "unmarked",
+            "We looked "
+          ],
+          [
+            "target",
+            "everywhere"
+          ],
+          [
+            "unmarked",
+            " for the ticket."
+          ]
+        ]
+      }
+    },
+    "concept.prep-place-vertical": {
+      "diagrams": [
+        {
+          "title": "Dentro, en contacto o debajo",
+          "kind": "space",
+          "note": "La pelota y la caja representan posiciones físicas. On también se usa en otras expresiones, como on the bus.",
+          "panels": [
+            {
+              "scene": "in",
+              "label": "in · dentro de",
+              "detail": "La pelota está en el interior de la caja."
+            },
+            {
+              "scene": "on",
+              "label": "on · sobre",
+              "detail": "La pelota toca la superficie de la caja."
+            },
+            {
+              "scene": "under",
+              "label": "under · debajo de",
+              "detail": "La pelota queda debajo de la caja."
+            }
+          ]
+        },
+        {
+          "title": "Más alto o más bajo",
+          "kind": "space",
+          "note": "Above indica un nivel superior. Under presenta la pelota directamente debajo en este dibujo. On añade contacto con la superficie.",
+          "panels": [
+            {
+              "scene": "above",
+              "label": "above · por encima de",
+              "detail": "La pelota se encuentra más arriba y no toca la caja."
+            },
+            {
+              "scene": "on",
+              "label": "on · sobre",
+              "detail": "La pelota apoya en la caja."
+            },
+            {
+              "scene": "under",
+              "label": "under · debajo de",
+              "detail": "La pelota queda por debajo de la caja."
+            }
+          ]
+        }
+      ],
+      "teaching": {
+        "how": "Elige una referencia y compara alturas. Under suele sugerir que algo queda directamente debajo o cubierto por la referencia. Below señala un nivel inferior y above un nivel superior.",
+        "why": "Puedes usar above o below al hablar de escalas sin objetos físicos. En el caso físico de on, importa el contacto con la superficie, no solo la altura.",
+        "tip": "Distingue on the shelf de above the shelf: en el primer caso, el objeto toca el estante.",
+        "spanish": "«Debajo» puede traducirse con under o below. Elige según quieras destacar la posición directa o un nivel inferior."
+      },
+      "extra_examples": [
+        {
+          "en": "The notice hangs above the ticket machine.",
+          "es": "El aviso cuelga por encima de la máquina de boletos.",
+          "segments": [
+            [
+              "unmarked",
+              "The notice hangs "
+            ],
+            [
+              "target",
+              "above the ticket machine"
+            ],
+            [
+              "unmarked",
+              "."
+            ]
+          ],
+          "note": "Above describe una posición más alta sin suponer contacto."
+        }
+      ],
+      "examples": {
+        "The spare mat is under the bed.": [
+          [
+            "unmarked",
+            "The spare mat is "
+          ],
+          [
+            "target",
+            "under the bed"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ],
+        "The thermometer reads ten degrees below zero.": [
+          [
+            "unmarked",
+            "The thermometer reads ten degrees "
+          ],
+          [
+            "target",
+            "below zero"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ],
+        "The shelf is above the sink.": [
+          [
+            "unmarked",
+            "The shelf is "
+          ],
+          [
+            "target",
+            "above the sink"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ]
+      }
+    },
+    "concept.pronouns-object": {
+      "teaching": {
+        "how": "Localiza primero el verbo o la preposición de la que depende la persona. Usa me, him, her, us o them en esa posición: por ejemplo, después de call o de for.",
+        "why": "La misma persona puede ser sujeto en una frase y objeto en otra. La forma cambia según su función, no según quién sea.",
+        "tip": "Pregunta primero quién realiza la acción y luego a quién afecta o se dirige.",
+        "spanish": "El pronombre inglés normalmente va tras el verbo o la preposición. En español, «me» puede unirse a «guardar»."
+      },
+      "extra_examples": [
+        {
+          "en": "Could you save a seat for me?",
+          "es": "¿Podrías guardarme un lugar?",
+          "segments": [
+            [
+              "unmarked",
+              "Could "
+            ],
+            [
+              "subject",
+              "you"
+            ],
+            [
+              "unmarked",
+              " save a seat for "
+            ],
+            [
+              "complement",
+              "me?"
+            ]
+          ],
+          "note": "Me aparece después de for. El sujeto de la petición es you."
+        }
+      ],
+      "comparisons": [
+        {
+          "title": "Quién actúa y quién recibe la acción",
+          "takeaway": "En la primera frase ella envía el enlace. En la segunda, el hablante pasa a ser sujeto y ella recibe el archivo. El color marca la función, no a la persona.",
+          "stages": [
+            {
+              "label": "Ella actúa",
+              "example": {
+                "en": "She sends me the link.",
+                "es": "Ella me envía el enlace.",
+                "segments": [
+                  [
+                    "subject",
+                    "She"
+                  ],
+                  [
+                    "verb",
+                    " sends"
+                  ],
+                  [
+                    "complement",
+                    " me"
+                  ],
+                  [
+                    "unmarked",
+                    " the link."
+                  ]
+                ]
+              }
+            },
+            {
+              "label": "Ella recibe",
+              "example": {
+                "en": "I send her the file.",
+                "es": "Yo le envío el archivo.",
+                "segments": [
+                  [
+                    "subject",
+                    "I"
+                  ],
+                  [
+                    "verb",
+                    " send"
+                  ],
+                  [
+                    "complement",
+                    " her"
+                  ],
+                  [
+                    "unmarked",
+                    " the file."
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "examples": {
+        "The driver waits for us near the station.": [
+          [
+            "unmarked",
+            "The driver waits for "
+          ],
+          [
+            "complement",
+            "us"
+          ],
+          [
+            "unmarked",
+            " near the station."
+          ]
+        ],
+        "I gave them the tickets.": [
+          [
+            "unmarked",
+            "I gave "
+          ],
+          [
+            "complement",
+            "them"
+          ],
+          [
+            "unmarked",
+            " the tickets."
+          ]
+        ]
+      }
+    },
+    "concept.pronouns-determiner": {
+      "teaching": {
+        "how": "Identifica a quién pertenece algo y coloca my, your, his, her, its, our o their antes del nombre de lo que posee. El nombre puede llevar un adjetivo entre ambos.",
+        "why": "El determinante depende del poseedor. Her significa que el poseedor es ella y funciona igual con nombre singular o plural.",
+        "tip": "Si a continuación aparece el nombre del objeto, necesitas un determinante posesivo.",
+        "spanish": "«Su» puede ocultar quién es el dueño. En inglés, his, her y their lo distinguen."
+      },
+      "extra_examples": [
+        {
+          "en": "Lena keeps her spare keys at work.",
+          "es": "Lena guarda sus llaves de repuesto en el trabajo.",
+          "segments": [
+            [
+              "unmarked",
+              "Lena keeps "
+            ],
+            [
+              "target",
+              "her spare keys"
+            ],
+            [
+              "unmarked",
+              " at work."
+            ]
+          ],
+          "note": "Her señala a Lena aunque keys esté en plural."
+        }
+      ],
+      "examples": {
+        "The rover charges its battery at noon.": [
+          [
+            "unmarked",
+            "The rover charges "
+          ],
+          [
+            "target",
+            "its battery"
+          ],
+          [
+            "unmarked",
+            " at noon."
+          ]
+        ],
+        "Maya packed her boots.": [
+          [
+            "unmarked",
+            "Maya packed "
+          ],
+          [
+            "target",
+            "her boots"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ]
+      }
+    },
+    "concept.pronouns-independent": {
+      "teaching": {
+        "how": "Si ya se sabe de qué objeto hablas, cambia la expresión completa por mine, yours, his, hers, ours o theirs. Puedes usar la forma resultante como sujeto o después de be.",
+        "why": "Mine sustituye a my más el nombre. Esta forma permite identificar al dueño y evitar repetir el objeto.",
+        "tip": "Mine y theirs ya incluyen el sentido de pertenencia. Escríbelos sin apóstrofo.",
+        "spanish": "Piensa en «el mío» o «las suyas». En inglés la forma posesiva independiente no cambia según el género o número del objeto."
+      },
+      "extra_examples": [
+        {
+          "en": "Those blue folders are theirs.",
+          "es": "Esas carpetas azules son suyas.",
+          "segments": [
+            [
+              "unmarked",
+              "Those blue folders "
+            ],
+            [
+              "verb",
+              "are"
+            ],
+            [
+              "target",
+              " theirs."
+            ]
+          ],
+          "note": "Theirs sustituye a their blue folders. No vuelve a aparecer el nombre después."
+        }
+      ],
+      "table": {
+        "title": "La misma persona, cuatro funciones",
+        "headers": [
+          "Persona",
+          "Sujeto u objeto",
+          "Delante de un nombre",
+          "Sustituye al nombre"
+        ],
+        "rows": [
+          [
+            "Yo",
+            "I enter. / Call me.",
+            "my ticket",
+            "The ticket is mine."
+          ],
+          [
+            "Ella",
+            "She enters. / Call her.",
+            "her ticket",
+            "The ticket is hers."
+          ],
+          [
+            "Ellos",
+            "They enter. / Call them.",
+            "their tickets",
+            "The tickets are theirs."
+          ]
+        ],
+        "note": "Her sirve tanto de objeto como de determinante. Un nombre después de her te ayuda a identificar el segundo caso."
+      },
+      "examples": {
+        "This charger is mine. Yours is on the shelf.": [
+          [
+            "unmarked",
+            "This charger is "
+          ],
+          [
+            "target",
+            "mine"
+          ],
+          [
+            "unmarked",
+            ". Yours is on the shelf."
+          ]
+        ],
+        "Their coats are dry. Ours are still wet.": [
+          [
+            "unmarked",
+            "Their coats are dry. "
+          ],
+          [
+            "target",
+            "Ours"
+          ],
+          [
+            "unmarked",
+            " are still wet."
+          ]
+        ]
+      }
+    },
+    "concept.be-short": {
+      "teaching": {
+        "how": "Para contestar de forma breve, usa Yes o No, sustituye el sujeto por el pronombre adecuado y repite la forma de be. En respuestas negativas puedes conservar not o usar una contracción.",
+        "why": "La pregunta ya aporta el resto de la información. El pronombre y el verbo conservan lo esencial de la respuesta.",
+        "tip": "En la respuesta afirmativa breve, termina en I am, she is o they are.",
+        "spanish": "Un «sí» o un «no» funciona en español. En inglés añadir el pronombre y el verbo es una respuesta natural y completa."
+      },
+      "extra_examples": [
+        {
+          "en": "Is Vera in the lab? No, she isn't.",
+          "es": "¿Vera está en el laboratorio? No.",
+          "segments": [
+            [
+              "verb",
+              "Is"
+            ],
+            [
+              "subject",
+              " Vera"
+            ],
+            [
+              "unmarked",
+              " in the lab? No, "
+            ],
+            [
+              "subject",
+              "she"
+            ],
+            [
+              "verb",
+              " isn't."
+            ]
+          ],
+          "note": "She sustituye a Vera. La respuesta breve mantiene la forma de be."
+        }
+      ],
+      "examples": {
+        "Are you the new guide? Yes, I am.": [
+          [
+            "unmarked",
+            "Are you the new guide? Yes, I "
+          ],
+          [
+            "verb",
+            "am"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ],
+        "Are the windows open? No, they aren't.": [
+          [
+            "unmarked",
+            "Are the windows open? No, they "
+          ],
+          [
+            "verb",
+            "aren't"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ]
+      }
+    },
+    "concept.simple-frequency": {
+      "teaching": {
+        "how": "Ubica el verbo principal. En el orden neutro, coloca usually, often o never antes de un verbo ordinario y después de be si be es el verbo principal.",
+        "why": "El adverbio indica con qué frecuencia ocurre la situación. Su posición depende del tipo de verbo y del énfasis, así que el orden neutro es una buena pauta inicial.",
+        "tip": "Con be, piensa en We are often early. Con un verbo ordinario, en We often arrive early.",
+        "spanish": "«Casi nunca» admite distintas posiciones en español. Usa el orden neutro inglés como punto de partida."
+      },
+      "extra_examples": [
+        {
+          "en": "I rarely take the last train.",
+          "es": "Rara vez tomo el último tren.",
+          "segments": [
+            [
+              "subject",
+              "I"
+            ],
+            [
+              "target",
+              " rarely"
+            ],
+            [
+              "verb",
+              " take"
+            ],
+            [
+              "complement",
+              " the last train."
+            ]
+          ],
+          "note": "Rarely va justo antes del verbo ordinario."
+        }
+      ],
+      "examples": {
+        "I usually repair bikes on weekends.": [
+          [
+            "unmarked",
+            "I "
+          ],
+          [
+            "target",
+            "usually"
+          ],
+          [
+            "unmarked",
+            " repair bikes on weekends."
+          ]
+        ],
+        "The gallery is often quiet before noon.": [
+          [
+            "unmarked",
+            "The gallery is "
+          ],
+          [
+            "target",
+            "often"
+          ],
+          [
+            "unmarked",
+            " quiet before noon."
+          ]
+        ]
+      },
+      "comparisons": [
+        {
+          "title": "Dónde va el adverbio de frecuencia",
+          "takeaway": "La posición cambia cuando be es el verbo principal. En el orden neutro, often va antes de arrive y después de is.",
+          "stages": [
+            {
+              "label": "Antes de un verbo ordinario",
+              "example": {
+                "en": "Nora often arrives early.",
+                "es": "Nora llega temprano a menudo.",
+                "segments": [
+                  [
+                    "subject",
+                    "Nora"
+                  ],
+                  [
+                    "target",
+                    " often"
+                  ],
+                  [
+                    "verb",
+                    " arrives"
+                  ],
+                  [
+                    "complement",
+                    " early."
+                  ]
+                ]
+              }
+            },
+            {
+              "label": "Después de be",
+              "example": {
+                "en": "Nora is often early.",
+                "es": "Nora suele llegar temprano.",
+                "segments": [
+                  [
+                    "subject",
+                    "Nora"
+                  ],
+                  [
+                    "verb",
+                    " is"
+                  ],
+                  [
+                    "target",
+                    " often"
+                  ],
+                  [
+                    "complement",
+                    " early."
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "concept.prep-time-point": {
+      "teaching": {
+        "how": "Si puedes ubicar el momento como una hora concreta, usa at. Aprende at noon, at midnight y at night como expresiones frecuentes. Para el fin de semana, observa la variedad regional.",
+        "why": "At enfoca el momento como un punto o una referencia convencional. At night puede describir un hábito nocturno, mientras que in the night puede señalar algo que ocurrió durante una noche.",
+        "tip": "Una hora concreta admite at, incluso junto a un día con on.",
+        "spanish": "Fíjate en la diferencia entre at the weekend, frecuente en Reino Unido, y on the weekend, frecuente en EE. UU."
+      },
+      "extra_examples": [
+        {
+          "en": "The ferry leaves at six on Thursday.",
+          "es": "El ferry sale el jueves a las seis.",
+          "segments": [
+            [
+              "unmarked",
+              "The ferry leaves "
+            ],
+            [
+              "target",
+              "at six"
+            ],
+            [
+              "target",
+              " on Thursday"
+            ],
+            [
+              "unmarked",
+              "."
+            ]
+          ],
+          "note": "At introduce la hora y on introduce el día."
+        }
+      ],
+      "examples": {
+        "The night bus leaves at midnight.": [
+          [
+            "unmarked",
+            "The night bus leaves "
+          ],
+          [
+            "target",
+            "at midnight"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ],
+        "They practice at night.": [
+          [
+            "unmarked",
+            "They practice "
+          ],
+          [
+            "target",
+            "at night"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ]
+      }
+    },
+    "concept.prep-place-relative": {
+      "teaching": {
+        "how": "Identifica qué sirve de referencia y desde dónde se describe. Usa behind o in front of para orientación, between para una posición intermedia y next to o near para proximidad.",
+        "why": "Next to sugiere estar al lado, mientras que near deja abierta la distancia exacta. Between necesita referencias identificables a ambos lados.",
+        "tip": "Si el mapa gira, vuelve a mirar la orientación del objeto de referencia antes de decidir qué queda delante.",
+        "spanish": "«Cerca» y «al lado» no son equivalentes. La diferencia también existe entre near y next to."
+      },
+      "extra_examples": [
+        {
+          "en": "A small café is next to the bookshop.",
+          "es": "Hay una cafetería pequeña al lado de la librería.",
+          "segments": [
+            [
+              "unmarked",
+              "A small café is "
+            ],
+            [
+              "target",
+              "next to the bookshop"
+            ],
+            [
+              "unmarked",
+              "."
+            ]
+          ],
+          "note": "Next to sitúa los dos locales uno junto al otro."
+        }
+      ],
+      "diagrams": [
+        {
+          "title": "Delante, detrás y entre objetos",
+          "kind": "space",
+          "note": "La referencia es la caja. La pelota superpuesta indica delante y el contorno punteado señala la parte oculta detrás.",
+          "panels": [
+            {
+              "scene": "front",
+              "label": "in front of · delante de",
+              "detail": "La pelota queda delante de la caja."
+            },
+            {
+              "scene": "behind",
+              "label": "behind · detrás de",
+              "detail": "La caja oculta parte de la pelota."
+            },
+            {
+              "scene": "between",
+              "label": "between · entre",
+              "detail": "La pelota ocupa el espacio entre dos cajas."
+            }
+          ]
+        },
+        {
+          "title": "Cerca, al lado o como punto de referencia",
+          "kind": "space",
+          "note": "Near indica proximidad sin fijar la distancia. At puede expresar una ubicación práctica como lugar de encuentro.",
+          "panels": [
+            {
+              "scene": "near",
+              "label": "near · cerca de",
+              "detail": "La pelota está cerca de la caja, con algo de separación."
+            },
+            {
+              "scene": "beside",
+              "label": "next to · al lado de",
+              "detail": "La pelota queda junto a un costado de la caja."
+            },
+            {
+              "scene": "at",
+              "label": "at · en ese punto",
+              "detail": "Piensa en la caja como el punto que permite localizar la pelota."
+            }
+          ]
+        }
+      ],
+      "examples": {
+        "The bike rack is behind the library.": [
+          [
+            "unmarked",
+            "The bike rack is "
+          ],
+          [
+            "target",
+            "behind the library"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ],
+        "A bench stands between the two trees.": [
+          [
+            "unmarked",
+            "A bench stands "
+          ],
+          [
+            "target",
+            "between the two trees"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ],
+        "The pharmacy is near the station.": [
+          [
+            "unmarked",
+            "The pharmacy is "
+          ],
+          [
+            "target",
+            "near the station"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ]
+      }
+    },
+    "concept.wh-selection": {
+      "teaching": {
+        "how": "Usa who para la identidad de una persona, whose para preguntar de quién es algo, y which al elegir dentro de un grupo conocido. Whose puede aparecer antes de un sustantivo.",
+        "why": "Whose gloves pide el dueño de los guantes, no su identidad como objeto. Which route presupone rutas que el interlocutor ya puede comparar.",
+        "tip": "Antes de preguntar, decide si necesitas una persona, un dueño o una elección.",
+        "spanish": "«Cuál» puede sugerir una elección, pero en inglés conviene usar which cuando el conjunto está delimitado."
+      },
+      "extra_examples": [
+        {
+          "en": "Which bus goes to the harbor, the blue one or the red one?",
+          "es": "¿Qué autobús va al puerto, el azul o el rojo?",
+          "segments": [
+            [
+              "target",
+              "Which bus"
+            ],
+            [
+              "verb",
+              " goes"
+            ],
+            [
+              "unmarked",
+              " to the harbor, the blue one or the red one?"
+            ]
+          ],
+          "note": "Las dos opciones se mencionan de forma explícita."
+        }
+      ],
+      "examples": {
+        "Who is your climbing partner?": [
+          [
+            "target",
+            "Who"
+          ],
+          [
+            "unmarked",
+            " is your climbing partner?"
+          ]
+        ],
+        "Whose badge is this?": [
+          [
+            "target",
+            "Whose"
+          ],
+          [
+            "unmarked",
+            " badge is this?"
+          ]
+        ],
+        "Which route do you prefer, the river path or the hill path?": [
+          [
+            "target",
+            "Which route"
+          ],
+          [
+            "unmarked",
+            " do you prefer, the river path or the hill path?"
+          ]
+        ]
+      }
+    },
+    "concept.wh-be-order": {
+      "teaching": {
+        "how": "Coloca el interrogativo al inicio. Cuando el interrogativo no sea el sujeto, adelanta la forma de be antes del sujeto y conserva el resto de la frase.",
+        "why": "Be ya aporta la concordancia. Is se usa con un sujeto singular, are con un plural en estas preguntas.",
+        "tip": "Al transformar The exits are here, conserva are en Where are the exits?",
+        "spanish": "«¿Dónde está?» puede omitir el nombre si se sobreentiende. En esta pregunta inglesa el sujeto sigue presente."
+      },
+      "extra_examples": [
+        {
+          "en": "Where is the lost-property desk?",
+          "es": "¿Dónde está el mostrador de objetos perdidos?",
+          "segments": [
+            [
+              "target",
+              "Where"
+            ],
+            [
+              "verb",
+              " is"
+            ],
+            [
+              "subject",
+              " the lost-property desk?"
+            ]
+          ]
+        }
+      ],
+      "examples": {
+        "Where are the chargers?": [
+          [
+            "unmarked",
+            "Where "
+          ],
+          [
+            "verb",
+            "are"
+          ],
+          [
+            "unmarked",
+            " the chargers?"
+          ]
+        ],
+        "Why is the side gate closed?": [
+          [
+            "unmarked",
+            "Why "
+          ],
+          [
+            "verb",
+            "is"
+          ],
+          [
+            "unmarked",
+            " the side gate closed?"
+          ]
+        ]
+      }
+    },
+    "concept.quant-some": {
+      "teaching": {
+        "how": "Usa some antes de un nombre plural o no contable cuando afirmas que hay una cantidad imprecisa. En un ofrecimiento o una petición también es natural si esa cantidad se plantea como disponible.",
+        "why": "Un ofrecimiento con some propone algo concreto. La pregunta neutral con any averigua si existe algo de ese tipo.",
+        "tip": "Distingue Would you like some…? de Do you have any…? según quieras ofrecer o averiguar.",
+        "spanish": "Según el contexto, some se traduce como «unos», «algo de» o se deja implícito."
+      },
+      "extra_examples": [
+        {
+          "en": "Could we have some extra napkins, please?",
+          "es": "¿Nos podría traer unas servilletas más, por favor?",
+          "segments": [
+            [
+              "unmarked",
+              "Could we have "
+            ],
+            [
+              "target",
+              "some extra napkins"
+            ],
+            [
+              "unmarked",
+              ", please?"
+            ]
+          ],
+          "note": "Se pide una cantidad sin precisar."
+        }
+      ],
+      "examples": {
+        "We packed some peaches for the trip.": [
+          [
+            "unmarked",
+            "We packed "
+          ],
+          [
+            "target",
+            "some peaches"
+          ],
+          [
+            "unmarked",
+            " for the trip."
+          ]
+        ],
+        "Would you like some lemonade?": [
+          [
+            "unmarked",
+            "Would you like "
+          ],
+          [
+            "target",
+            "some lemonade"
+          ],
+          [
+            "unmarked",
+            "?"
+          ]
+        ],
+        "Could I have some soap, please?": [
+          [
+            "unmarked",
+            "Could I have "
+          ],
+          [
+            "target",
+            "some soap"
+          ],
+          [
+            "unmarked",
+            ", please?"
+          ]
+        ]
+      }
+    },
+    "concept.quant-any": {
+      "teaching": {
+        "how": "En preguntas neutrales y negaciones, usa any para comprobar o negar la existencia de una cantidad. En una afirmación de libre elección, puede equivaler a cualquiera.",
+        "why": "Any en libre elección deja abierta la selección. You can take any notebook permite elegir un cuaderno entre varias opciones.",
+        "tip": "Si puedes decir «cualquiera» en español, considera la forma afirmativa con any.",
+        "spanish": "En «no tenemos tinta», el español puede omitir «nada de». El inglés puede decir We don't have any ink."
+      },
+      "extra_examples": [
+        {
+          "en": "You may pick any folder from this shelf.",
+          "es": "Puedes elegir cualquier carpeta de este estante.",
+          "segments": [
+            [
+              "unmarked",
+              "You may pick "
+            ],
+            [
+              "target",
+              "any folder"
+            ],
+            [
+              "unmarked",
+              " from this shelf."
+            ]
+          ],
+          "note": "Es una afirmación de libre elección y folder va en singular."
+        }
+      ],
+      "examples": {
+        "Do you have any paper?": [
+          [
+            "unmarked",
+            "Do you have "
+          ],
+          [
+            "target",
+            "any paper"
+          ],
+          [
+            "unmarked",
+            "?"
+          ]
+        ],
+        "We don't have any glue.": [
+          [
+            "unmarked",
+            "We don't have "
+          ],
+          [
+            "target",
+            "any glue"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ],
+        "You can borrow any helmet.": [
+          [
+            "unmarked",
+            "You can borrow "
+          ],
+          [
+            "target",
+            "any helmet"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ]
+      }
+    },
+    "concept.quant-every": {
+      "teaching": {
+        "how": "Pon every delante de un nombre contable singular. Cuando todo el grupo funciona como sujeto, utiliza un verbo en singular.",
+        "why": "Every recorre uno por uno todos los miembros de un conjunto. Any permite escoger un miembro sin exigir que se consideren todos.",
+        "tip": "Separa every day, que indica frecuencia, del adjetivo everyday.",
+        "spanish": "A veces se traduce por «todos». Comprueba la concordancia inglesa con el singular."
+      },
+      "extra_examples": [
+        {
+          "en": "Every student brings a pencil to the workshop.",
+          "es": "Cada estudiante lleva un lápiz al taller.",
+          "segments": [
+            [
+              "subject",
+              "Every student"
+            ],
+            [
+              "verb",
+              " brings"
+            ],
+            [
+              "unmarked",
+              " a pencil to the workshop."
+            ]
+          ],
+          "note": "El conjunto incluye a todos, pero el sujeto gramatical está en singular."
+        }
+      ],
+      "diagrams": [
+        {
+          "title": "Una parte, una elección, ninguna unidad o todas",
+          "kind": "quantity",
+          "note": "Los círculos representan asientos. Ilustran estas cuatro frases. Los cuantificadores también se usan con significados y nombres de otros tipos.",
+          "panels": [
+            {
+              "scene": "some",
+              "label": "some seats",
+              "detail": "Hay algunos asientos disponibles."
+            },
+            {
+              "scene": "any",
+              "label": "any seat",
+              "detail": "Puedes elegir cualquiera de los cuatro asientos."
+            },
+            {
+              "scene": "no",
+              "label": "no seats",
+              "detail": "Ningún asiento está disponible."
+            },
+            {
+              "scene": "every",
+              "label": "every seat",
+              "detail": "Todos los asientos, uno por uno."
+            }
+          ]
+        }
+      ],
+      "table": {
+        "title": "Cuatro maneras de hablar de un grupo",
+        "headers": [
+          "Forma",
+          "Ejemplo",
+          "Idea"
+        ],
+        "rows": [
+          [
+            "some",
+            "We saved some tickets.",
+            "Una cantidad sin precisar."
+          ],
+          [
+            "any",
+            "Do you have any tickets?",
+            "Preguntamos si hay boletos."
+          ],
+          [
+            "no",
+            "There are no tickets left.",
+            "No queda ninguno."
+          ],
+          [
+            "every",
+            "Every ticket has a code.",
+            "Cada boleto del conjunto."
+          ]
+        ],
+        "note": "Any también permite la libre elección. Compara Take any ticket con Check every ticket."
+      },
+      "examples": {
+        "Every locker has a number.": [
+          [
+            "subject",
+            "Every locker"
+          ],
+          [
+            "unmarked",
+            " has a number."
+          ]
+        ],
+        "Mira feeds the cat every day.": [
+          [
+            "unmarked",
+            "Mira feeds the cat "
+          ],
+          [
+            "target",
+            "every day"
+          ],
+          [
+            "unmarked",
+            "."
+          ]
+        ]
+      }
+    }
+  }
+}

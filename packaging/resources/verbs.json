@@ -1,0 +1,19 @@
+{
+  "version": "2.1",
+  "sources": ["EnglishFlow · Catálogo inicial original"],
+  "total": 12,
+  "verbs": [
+    {"id": 1, "infinitive": "visit", "past_simple": "visited", "past_participle": "visited", "gerund": "visiting", "translation": "visitar", "type": "Regular", "block": "Bloque 1"},
+    {"id": 2, "infinitive": "pack", "past_simple": "packed", "past_participle": "packed", "gerund": "packing", "translation": "empacar", "type": "Regular", "block": "Bloque 1"},
+    {"id": 3, "infinitive": "carry", "past_simple": "carried", "past_participle": "carried", "gerund": "carrying", "translation": "llevar", "type": "Regular", "block": "Bloque 1"},
+    {"id": 4, "infinitive": "plan", "past_simple": "planned", "past_participle": "planned", "gerund": "planning", "translation": "planear", "type": "Regular", "block": "Bloque 2"},
+    {"id": 5, "infinitive": "use", "past_simple": "used", "past_participle": "used", "gerund": "using", "translation": "usar", "type": "Regular", "block": "Bloque 2"},
+    {"id": 6, "infinitive": "wait", "past_simple": "waited", "past_participle": "waited", "gerund": "waiting", "translation": "esperar", "type": "Regular", "block": "Bloque 2"},
+    {"id": 7, "infinitive": "write", "past_simple": "wrote", "past_participle": "written", "gerund": "writing", "translation": "escribir", "type": "Irregular", "block": "Bloque 1"},
+    {"id": 8, "infinitive": "read", "past_simple": "read", "past_participle": "read", "gerund": "reading", "translation": "leer", "type": "Irregular", "block": "Bloque 1"},
+    {"id": 9, "infinitive": "teach", "past_simple": "taught", "past_participle": "taught", "gerund": "teaching", "translation": "enseñar", "type": "Irregular", "block": "Bloque 1"},
+    {"id": 10, "infinitive": "choose", "past_simple": "chose", "past_participle": "chosen", "gerund": "choosing", "translation": "elegir", "type": "Irregular", "block": "Bloque 2"},
+    {"id": 11, "infinitive": "bring", "past_simple": "brought", "past_participle": "brought", "gerund": "bringing", "translation": "traer", "type": "Irregular", "block": "Bloque 2"},
+    {"id": 12, "infinitive": "go", "past_simple": "went", "past_participle": "gone", "gerund": "going", "translation": "ir", "type": "Irregular", "block": "Bloque 2"}
+  ]
+}

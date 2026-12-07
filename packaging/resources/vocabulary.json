@@ -1,0 +1,19 @@
+{
+  "version": "2.0",
+  "sources": ["EnglishFlow · Catálogo inicial original"],
+  "total": 12,
+  "words": [
+    {"id": 1, "word": "notebook", "translation": "cuaderno", "lesson": 1, "category": "Noun", "example": "I keep my notes in a green notebook."},
+    {"id": 2, "word": "whiteboard", "translation": "pizarra blanca", "lesson": 1, "category": "Noun", "example": "Our teacher draws a map on the whiteboard."},
+    {"id": 3, "word": "to underline", "translation": "subrayar", "lesson": 2, "category": "Verb", "example": "Please underline the main idea in this paragraph."},
+    {"id": 4, "word": "quiet", "translation": "silencioso", "lesson": 2, "category": "Adjective", "example": "The study room is quiet after lunch."},
+    {"id": 5, "word": "intersection", "translation": "cruce", "lesson": 11, "category": "Noun", "example": "Turn left at the next intersection."},
+    {"id": 6, "word": "fare", "translation": "tarifa", "lesson": 11, "category": "Noun", "example": "The bus fare includes one transfer."},
+    {"id": 7, "word": "nearby", "translation": "cerca", "lesson": 12, "category": "Adverb", "example": "We can wait nearby until the train arrives."},
+    {"id": 8, "word": "to cross", "translation": "cruzar", "lesson": 12, "category": "Verb", "example": "We cross the bridge on our way to work."},
+    {"id": 9, "word": "receipt", "translation": "recibo", "lesson": 21, "category": "Noun", "example": "Keep your receipt in case you need a refund."},
+    {"id": 10, "word": "ripe", "translation": "maduro", "lesson": 21, "category": "Adjective", "example": "These pears are ripe and ready to eat."},
+    {"id": 11, "word": "to weigh", "translation": "pesar", "lesson": 22, "category": "Verb", "example": "Could you weigh these apples for me?"},
+    {"id": 12, "word": "in stock", "translation": "en existencias", "lesson": 22, "category": "Idiom", "example": "The shop has my size in stock."}
+  ]
+}

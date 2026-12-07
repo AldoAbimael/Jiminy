@@ -1,0 +1,34 @@
+Avisos de componentes de Jiminy para Windows
+
+Las licencias incluidas identifican sus propios componentes. Jiminy
+conserva la autoría y los derechos aplicables a su código y sus materiales.
+
+Python 3.14.7 y sus extensiones se obtuvieron del intérprete instalado de
+CPython. Los binarios de Tcl/Tk y Microsoft Visual C++ Runtime proceden de
+esa misma instalación. SQLite 3.50.4 es de dominio público según sus autores.
+https://github.com/python/cpython/blob/v3.14.7/PCbuild/get_externals.bat
+https://sqlite.org/copyright.html
+https://learn.microsoft.com/cpp/windows/redistributing-visual-cpp-files
+
+Textos de licencia de las dependencias de Python, Tcl/Tk y las bibliotecas
+de interfaz: copiados del propio entorno de compilación. Los directorios
+identificados por paquete contienen los avisos de su distribución original.
+PyInstaller aporta el arrancador del ejecutable.
+
+Textos de licencia adicionales copiados de sus proyectos de origen:
+https://github.com/openssl/openssl/blob/openssl-3.5.7/LICENSE.txt
+https://github.com/madler/zlib/blob/v1.3.2/LICENSE
+https://github.com/zlib-ng/zlib-ng/blob/2.2.4/LICENSE.md
+https://github.com/facebook/zstd/blob/v1.5.7/LICENSE
+https://github.com/libtom/libtommath/blob/v1.3.0/LICENSE
+https://github.com/googlefonts/roboto-2/blob/main/LICENSE
+
+Recursos educativos de Gramática: material de Jiminy. Referencias
+empleadas para comprobar reglas y usos:
+https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2
+https://dictionary.cambridge.org/grammar/british-grammar/
+
+La edición distribuible contiene catálogos iniciales originales.
+El logotipo oficial fue generado mediante ChatGPT por iniciativa del usuario.
+El usuario autorizó su incorporación al repositorio, sujeta a los derechos
+de terceros aplicables. Los PNG y el ICO conservan el diseño validado en 7C.

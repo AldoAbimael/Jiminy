@@ -1,0 +1,3711 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "topic.pronouns",
+      "title": "Personal and Possessive Pronouns",
+      "lessons": [
+        {
+          "id": "lesson.pronouns-basics",
+          "title": "Sujeto, objeto y posesión",
+          "difficulty": "beginner",
+          "concepts": [
+            {
+              "id": "concept.pronouns-subject",
+              "title": "Pronombres de sujeto · subject pronouns",
+              "explanation": "El pronombre de sujeto indica de quién hablamos. En inglés normalmente se escribe el sujeto de una oración declarativa, aunque en español pueda quedar implícito.",
+              "rules": [
+                "Sujeto + verbo: I, you, he, she, it, we, they.",
+                "Cuadro I (sujeto / objeto / determinante / posesivo): I / me / my / mine; you / you / your / yours; he / him / his / his; she / her / her / hers.",
+                "Cuadro II, en el mismo orden: it / it / its / —; we / us / our / ours; they / them / their / theirs. You sirve para una o varias personas. El guion indica que aquí no enseñamos un posesivo independiente de uso habitual para it."
+              ],
+              "examples": [
+                {
+                  "en": "Eva and I work on Saturdays. We share a ride.",
+                  "es": "Eva y yo trabajamos los sábados. Viajamos juntos."
+                },
+                {
+                  "en": "The screen is dark. It needs power.",
+                  "es": "La pantalla está apagada. Necesita corriente."
+                }
+              ],
+              "exceptions": [
+                "En imperativos como Please sit down se sobreentiende you. They también puede referirse a una sola persona y conserva la concordancia de they."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "Us share a ride.",
+                  "correction": "We share a ride.",
+                  "explanation": "El verbo necesita un sujeto, así que usamos we."
+                }
+              ]
+            },
+            {
+              "id": "concept.pronouns-object",
+              "title": "Pronombres de objeto · object pronouns",
+              "explanation": "Estos pronombres reciben la acción o aparecen como complemento de una preposición.",
+              "rules": [
+                "Después del verbo o de una preposición: me, you, him, her, it, us, them.",
+                "Compara She calls me con I call her. She e I son sujetos. Me y her son objetos."
+              ],
+              "examples": [
+                {
+                  "en": "The driver waits for us near the station.",
+                  "es": "El conductor nos espera cerca de la estación."
+                },
+                {
+                  "en": "I gave them the tickets.",
+                  "es": "Les di las entradas."
+                }
+              ],
+              "exceptions": [
+                "You e it tienen la misma forma como sujeto y como objeto. Her también puede ser un determinante delante de un sustantivo."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "They waited for we.",
+                  "correction": "They waited for us.",
+                  "explanation": "Después de for se usa la forma de objeto us."
+                }
+              ]
+            },
+            {
+              "id": "concept.pronouns-determiner",
+              "title": "Determinantes posesivos · possessive determiners",
+              "explanation": "Un determinante posesivo acompaña al sustantivo y señala con quién se relaciona. En algunos materiales escolares se llama adjetivo posesivo.",
+              "rules": [
+                "Determinante + sustantivo: my, your, his, her, its, our, their.",
+                "Elige el determinante por el poseedor en el contexto del ejercicio. Her bag y her bags conservan her en singular y plural.",
+                "Its expresa pertenencia. It’s abrevia it is o it has."
+              ],
+              "examples": [
+                {
+                  "en": "The rover charges its battery at noon.",
+                  "es": "El vehículo explorador carga su batería al mediodía."
+                },
+                {
+                  "en": "Maya packed her boots.",
+                  "es": "Maya guardó sus botas."
+                }
+              ],
+              "exceptions": [
+                "His también funciona solo como pronombre posesivo. Its aparece en its own y en expresiones con sustantivo, pero se evita como posesivo aislado en el inglés corriente."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "The rover charges it's battery.",
+                  "correction": "The rover charges its battery.",
+                  "explanation": "Aquí se expresa pertenencia. El posesivo its va sin apóstrofo."
+                }
+              ]
+            },
+            {
+              "id": "concept.pronouns-independent",
+              "title": "Pronombres posesivos · possessive pronouns",
+              "explanation": "Un pronombre posesivo reemplaza una expresión que ya incluye el sustantivo. Permite evitar repetirla.",
+              "rules": [
+                "Mine, yours, his, hers, ours y theirs pueden aparecer sin sustantivo.",
+                "My scarf → mine. Her seat → hers. Their tools → theirs. His mantiene la misma forma antes de un sustantivo y al sustituirlo."
+              ],
+              "examples": [
+                {
+                  "en": "This charger is mine. Yours is on the shelf.",
+                  "es": "Este cargador es mío. El tuyo está en la repisa."
+                },
+                {
+                  "en": "Their coats are dry. Ours are still wet.",
+                  "es": "Sus abrigos están secos. Los nuestros siguen mojados."
+                }
+              ],
+              "exceptions": [
+                "Los posesivos de esta lista se escriben sin apóstrofo. Para una cosa o animal suele ser más natural repetir el sustantivo o usar una expresión como the dog’s."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "This notebook is her.",
+                  "correction": "This notebook is hers.",
+                  "explanation": "Hers reemplaza her notebook."
+                }
+              ]
+            }
+          ],
+          "exercises": [
+            {
+              "id": "exercise.pronouns-lina-and-i",
+              "concept_id": "concept.pronouns-subject",
+              "kind": "gap",
+              "prompt": "Sustituye solo el sujeto Lina and I: ___ take the same bus.",
+              "explanation": "We incluye a quien habla y a Lina. Us se usa como objeto.",
+              "hints": [
+                "Incluye a quien habla en el grupo."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "We"
+              ]
+            },
+            {
+              "id": "exercise.pronouns-call-maya",
+              "concept_id": "concept.pronouns-object",
+              "kind": "gap",
+              "prompt": "Maya usa she en inglés. Escribe el pronombre que la sustituye: I call ___ after class.",
+              "explanation": "Her ocupa el lugar de Maya después del verbo call. Hers expresa pertenencia.",
+              "hints": [
+                "Identifica a quién llama la persona."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "her"
+              ]
+            },
+            {
+              "id": "exercise.pronouns-rover-battery",
+              "concept_id": "concept.pronouns-determiner",
+              "kind": "gap",
+              "prompt": "El vehículo revisa su propia batería. Completa con el posesivo inglés: The rover checks ___ battery before sunset.",
+              "explanation": "Its indica que la batería pertenece al vehículo y acompaña a battery.",
+              "hints": [
+                "Busca la forma que acompaña a un sustantivo."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "its"
+              ]
+            },
+            {
+              "id": "exercise.pronouns-spare-key",
+              "concept_id": "concept.pronouns-independent",
+              "kind": "transform",
+              "prompt": "Sustituye my key por un pronombre posesivo y conserva el resto: This key is my key.",
+              "explanation": "Mine reemplaza toda la expresión my key.",
+              "hints": [
+                "Evita repetir el sustantivo key."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "This key is mine."
+              ],
+              "ignore_final_period": true
+            },
+            {
+              "id": "exercise.pronouns-projector",
+              "concept_id": "concept.pronouns-subject",
+              "kind": "choice",
+              "prompt": "Sustituye el sujeto The projector: ___ is on the cart.",
+              "explanation": "It es el sujeto singular habitual para un aparato. Them es una forma de objeto.",
+              "hints": [
+                "El sujeto se refiere a un solo objeto."
+              ],
+              "options": [
+                {
+                  "id": "op-it",
+                  "text": "It"
+                },
+                {
+                  "id": "op-them",
+                  "text": "Them"
+                },
+                {
+                  "id": "op-they",
+                  "text": "They"
+                }
+              ],
+              "correct_option_id": "op-it"
+            },
+            {
+              "id": "exercise.pronouns-library-visit",
+              "concept_id": "concept.pronouns-subject",
+              "kind": "order",
+              "prompt": "Ordena una oración afirmativa sobre una visita habitual. Deja la expresión de tiempo al final.",
+              "explanation": "They funciona como sujeto. La expresión on Mondays indica la frecuencia de la visita.",
+              "hints": [
+                "Busca el sujeto y luego el verbo."
+              ],
+              "tokens": [
+                {
+                  "id": "tok-mondays",
+                  "text": "Mondays"
+                },
+                {
+                  "id": "tok-library",
+                  "text": "library"
+                },
+                {
+                  "id": "tok-visit",
+                  "text": "visit"
+                },
+                {
+                  "id": "tok-they",
+                  "text": "They"
+                },
+                {
+                  "id": "tok-the",
+                  "text": "the"
+                },
+                {
+                  "id": "tok-on",
+                  "text": "on"
+                },
+                {
+                  "id": "tok-period",
+                  "text": "."
+                }
+              ],
+              "orders": [
+                [
+                  "tok-they",
+                  "tok-visit",
+                  "tok-the",
+                  "tok-library",
+                  "tok-on",
+                  "tok-mondays",
+                  "tok-period"
+                ]
+              ]
+            },
+            {
+              "id": "exercise.pronouns-correct-subject",
+              "concept_id": "concept.pronouns-subject",
+              "kind": "correction",
+              "prompt": "Corrige solamente el sujeto: Him leads the tour.",
+              "explanation": "He es la forma de sujeto. Him se usa como objeto.",
+              "hints": [
+                "El guía realiza la acción."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "He leads the tour."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.pronouns-you-plural",
+              "concept_id": "concept.pronouns-subject",
+              "kind": "true_false",
+              "prompt": "¿Verdadero o falso? You puede ser el sujeto al hablar con una sola persona o con un grupo.",
+              "explanation": "El inglés usa you en ambos casos. El contexto indica a cuántas personas se dirige.",
+              "hints": [
+                "Piensa en cómo se distingue tú de ustedes en español."
+              ],
+              "options": [
+                {
+                  "id": "true",
+                  "text": "Verdadero"
+                },
+                {
+                  "id": "false",
+                  "text": "Falso"
+                }
+              ],
+              "correct_option_id": "true"
+            },
+            {
+              "id": "exercise.pronouns-pick-up-us",
+              "concept_id": "concept.pronouns-object",
+              "kind": "choice",
+              "prompt": "Reemplaza a Nina and me: The shuttle picks ___ up at the gate.",
+              "explanation": "Us incluye a quien habla y funciona como objeto de picks up.",
+              "hints": [
+                "El verbo describe lo que hace el transporte con el grupo."
+              ],
+              "options": [
+                {
+                  "id": "op-we",
+                  "text": "we"
+                },
+                {
+                  "id": "op-our",
+                  "text": "our"
+                },
+                {
+                  "id": "op-ours",
+                  "text": "ours"
+                },
+                {
+                  "id": "op-us",
+                  "text": "us"
+                }
+              ],
+              "correct_option_id": "op-us"
+            },
+            {
+              "id": "exercise.pronouns-walk-with-them",
+              "concept_id": "concept.pronouns-object",
+              "kind": "order",
+              "prompt": "Ordena una afirmación para decir que caminas con ellos hasta la estación. Deja la expresión de destino al final.",
+              "explanation": "Después de with va them, la forma de objeto.",
+              "hints": [
+                "Une la preposición with con su complemento."
+              ],
+              "tokens": [
+                {
+                  "id": "tok-period",
+                  "text": "."
+                },
+                {
+                  "id": "tok-the",
+                  "text": "the"
+                },
+                {
+                  "id": "tok-them",
+                  "text": "them"
+                },
+                {
+                  "id": "tok-walk",
+                  "text": "walk"
+                },
+                {
+                  "id": "tok-i",
+                  "text": "I"
+                },
+                {
+                  "id": "tok-with",
+                  "text": "with"
+                },
+                {
+                  "id": "tok-to",
+                  "text": "to"
+                },
+                {
+                  "id": "tok-station",
+                  "text": "station"
+                }
+              ],
+              "orders": [
+                [
+                  "tok-i",
+                  "tok-walk",
+                  "tok-with",
+                  "tok-them",
+                  "tok-to",
+                  "tok-the",
+                  "tok-station",
+                  "tok-period"
+                ]
+              ]
+            },
+            {
+              "id": "exercise.pronouns-correct-for",
+              "concept_id": "concept.pronouns-object",
+              "kind": "correction",
+              "prompt": "Corrige solo el pronombre después de for: The seat is for she.",
+              "explanation": "For es una preposición y exige la forma de objeto her.",
+              "hints": [
+                "She funciona como sujeto en otra posición."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "The seat is for her."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.pronouns-see-you",
+              "concept_id": "concept.pronouns-object",
+              "kind": "translation",
+              "prompt": "Traduce «Te veo» con I y el verbo see. Escribe la oración completa.",
+              "explanation": "You es el objeto de see. La misma forma también puede ser sujeto en otras frases.",
+              "hints": [
+                "Puedes identificar la persona que realiza la acción en la terminación de veo."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "I see you."
+              ],
+              "ignore_final_period": true
+            },
+            {
+              "id": "exercise.pronouns-maya-notes",
+              "concept_id": "concept.pronouns-determiner",
+              "kind": "choice",
+              "prompt": "Maya usa she en inglés. Elige la palabra que conserva el sentido de Maya’s notes: Maya shares ___ notes.",
+              "explanation": "Her indica quién escribió o tiene las notas y acompaña a notes. Hers sustituiría la expresión completa.",
+              "hints": [
+                "Notes sigue presente."
+              ],
+              "options": [
+                {
+                  "id": "op-hers",
+                  "text": "hers"
+                },
+                {
+                  "id": "op-she",
+                  "text": "she"
+                },
+                {
+                  "id": "op-her",
+                  "text": "her"
+                }
+              ],
+              "correct_option_id": "op-her"
+            },
+            {
+              "id": "exercise.pronouns-correct-their",
+              "concept_id": "concept.pronouns-determiner",
+              "kind": "correction",
+              "prompt": "Corrige únicamente el posesivo: The players put theirs bags by the bench.",
+              "explanation": "Their acompaña a bags. Theirs reemplazaría their bags.",
+              "hints": [
+                "Comprueba si el sustantivo sigue después del posesivo."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "The players put their bags by the bench."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.pronouns-pack-our",
+              "concept_id": "concept.pronouns-determiner",
+              "kind": "order",
+              "prompt": "Ordena «Guardamos nuestros almuerzos» en inglés.",
+              "explanation": "Our acompaña a lunches y señala que son de quienes hablan.",
+              "hints": [
+                "Forma una expresión posesiva con lunches."
+              ],
+              "tokens": [
+                {
+                  "id": "tok-lunches",
+                  "text": "lunches"
+                },
+                {
+                  "id": "tok-pack",
+                  "text": "pack"
+                },
+                {
+                  "id": "tok-we",
+                  "text": "We"
+                },
+                {
+                  "id": "tok-our",
+                  "text": "our"
+                },
+                {
+                  "id": "tok-period",
+                  "text": "."
+                }
+              ],
+              "orders": [
+                [
+                  "tok-we",
+                  "tok-pack",
+                  "tok-our",
+                  "tok-lunches",
+                  "tok-period"
+                ]
+              ]
+            },
+            {
+              "id": "exercise.pronouns-apostrophe",
+              "concept_id": "concept.pronouns-determiner",
+              "kind": "true_false",
+              "prompt": "¿Verdadero o falso? It’s y its significan lo mismo en The drone lost its signal.",
+              "explanation": "Its es el determinante posesivo de signal. It’s contrae it is o it has y no encaja en esta posición.",
+              "hints": [
+                "Intenta sustituir it’s por sus formas desarrolladas."
+              ],
+              "options": [
+                {
+                  "id": "true",
+                  "text": "Verdadero"
+                },
+                {
+                  "id": "false",
+                  "text": "Falso"
+                }
+              ],
+              "correct_option_id": "false",
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.pronouns-hers-stool",
+              "concept_id": "concept.pronouns-independent",
+              "kind": "choice",
+              "prompt": "Sustituye solo Ana’s stool: This stool is ___. Usa un pronombre que conserve la dueña.",
+              "explanation": "Hers sustituye toda la expresión posesiva. Her tendría que acompañar a un sustantivo.",
+              "hints": [
+                "Ana es la dueña y stool no se repite."
+              ],
+              "options": [
+                {
+                  "id": "op-her",
+                  "text": "her"
+                },
+                {
+                  "id": "op-hers",
+                  "text": "hers"
+                },
+                {
+                  "id": "op-she",
+                  "text": "she"
+                },
+                {
+                  "id": "op-theirs",
+                  "text": "theirs"
+                }
+              ],
+              "correct_option_id": "op-hers"
+            },
+            {
+              "id": "exercise.pronouns-our-tent",
+              "concept_id": "concept.pronouns-independent",
+              "kind": "gap",
+              "prompt": "Sustituye our tent con un solo pronombre: That tent is ___.",
+              "explanation": "Ours reemplaza our tent sin repetir tent.",
+              "hints": [
+                "El poseedor es el grupo que incluye a quien habla."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "ours"
+              ]
+            },
+            {
+              "id": "exercise.pronouns-translate-theirs",
+              "concept_id": "concept.pronouns-independent",
+              "kind": "translation",
+              "prompt": "Traduce «Las maletas son de ellos». Usa The suitcases y termina con un pronombre posesivo.",
+              "explanation": "Theirs aparece sin un sustantivo detrás. Are concuerda con suitcases.",
+              "hints": [
+                "Distingue their antes del sustantivo de la forma que lo reemplaza."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "The suitcases are theirs."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.pronouns-his-roles",
+              "concept_id": "concept.pronouns-independent",
+              "kind": "true_false",
+              "prompt": "¿Verdadero o falso? His funciona delante del sustantivo en his helmet y solo en The helmet is his.",
+              "explanation": "His tiene la misma forma como determinante y como pronombre posesivo.",
+              "hints": [
+                "Comprueba qué palabra acompaña a his en cada ejemplo."
+              ],
+              "options": [
+                {
+                  "id": "true",
+                  "text": "Verdadero"
+                },
+                {
+                  "id": "false",
+                  "text": "Falso"
+                }
+              ],
+              "correct_option_id": "true",
+              "difficulty": "intermediate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "topic.be",
+      "title": "Verb To Be",
+      "lessons": [
+        {
+          "id": "lesson.be-present",
+          "title": "Identidad, estados y preguntas con be",
+          "difficulty": "beginner",
+          "concepts": [
+            {
+              "id": "concept.be-affirmative",
+              "title": "Am, is, are en afirmaciones",
+              "explanation": "El verbo be describe quién es alguien, cómo está, dónde está y qué edad tiene. En español se traduce según el sentido, por ejemplo con ser, estar o tener.",
+              "rules": [
+                "I am; he, she, it is; you, we, they are. Con un nombre singular usa is y con un sujeto plural usa are.",
+                "Sujeto + am/is/are + complemento. Para la edad, usa be + número (+ years old). Para una profesión singular se suele incluir a/an.",
+                "Las contracciones afirmativas comunes son I’m, you’re, he’s, she’s, it’s, we’re y they’re."
+              ],
+              "examples": [
+                {
+                  "en": "I'm an electrician.",
+                  "es": "Soy electricista."
+                },
+                {
+                  "en": "My cousin is sixteen.",
+                  "es": "Mi primo tiene dieciséis años."
+                },
+                {
+                  "en": "The tools are in the van.",
+                  "es": "Las herramientas están en la camioneta."
+                }
+              ],
+              "exceptions": [
+                "En inglés pueden usarse you are y they are aunque el referente sea una sola persona. La elección del verbo sigue al pronombre."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "My cousin has sixteen years.",
+                  "correction": "My cousin is sixteen years old.",
+                  "explanation": "Para indicar edad se usa be y la unidad years old."
+                }
+              ]
+            },
+            {
+              "id": "concept.be-negative",
+              "title": "Negación con be",
+              "explanation": "Coloca not después de am, is o are para negar la descripción o la ubicación.",
+              "rules": [
+                "Sujeto + am/is/are + not + complemento.",
+                "Con is y are se puede unir not al verbo: isn't, aren't. También se puede contraer el sujeto y be: she’s not, they’re not.",
+                "En el inglés estándar que se enseña aquí, usa I’m not o I am not."
+              ],
+              "examples": [
+                {
+                  "en": "I'm not hungry now.",
+                  "es": "Ahora no tengo hambre."
+                },
+                {
+                  "en": "The spare keys aren't in the drawer.",
+                  "es": "Las llaves de repuesto no están en el cajón."
+                }
+              ],
+              "exceptions": [
+                "En algunas variedades regionales existe amn’t. En esta lección se practican las formas estándar más extendidas."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "We don't are busy.",
+                  "correction": "We are not busy.",
+                  "explanation": "Be forma su negación sin do."
+                }
+              ]
+            },
+            {
+              "id": "concept.be-question",
+              "title": "Preguntas directas con be",
+              "explanation": "Para preguntar por un estado, una ubicación o una identidad, se coloca primero la forma de be en preguntas de sí o no.",
+              "rules": [
+                "Am/Is/Are + sujeto + complemento + ?",
+                "Con una palabra interrogativa que no sea el sujeto: Where/When/How old + am/is/are + sujeto + ?"
+              ],
+              "examples": [
+                {
+                  "en": "Are your cousins at the station?",
+                  "es": "¿Tus primos están en la estación?"
+                },
+                {
+                  "en": "How old is your niece?",
+                  "es": "¿Cuántos años tiene tu sobrina?"
+                }
+              ],
+              "exceptions": [
+                "Si la palabra interrogativa es el sujeto, como en Who is at the door?, la pregunta mantiene Who + is. En conversaciones se oye entonación interrogativa con el orden de una afirmación. Aquí practicamos la inversión en preguntas neutras."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "Does the printer be ready?",
+                  "correction": "Is the printer ready?",
+                  "explanation": "Con be como verbo principal, se adelanta is en esta pregunta."
+                }
+              ]
+            },
+            {
+              "id": "concept.be-short",
+              "title": "Respuestas cortas con be",
+              "explanation": "En una respuesta corta basta con yes o no, el pronombre y una forma de be. La respuesta conserva la persona y el número de quien se describe.",
+              "rules": [
+                "Yes, + sujeto + am/is/are.",
+                "No, + sujeto + am/is/are + not. En las negativas se permiten las contracciones habituales.",
+                "En una respuesta afirmativa corta, se conserva la forma completa al final: Yes, she is."
+              ],
+              "examples": [
+                {
+                  "en": "Are you the new guide? Yes, I am.",
+                  "es": "¿Eres el nuevo guía? Sí."
+                },
+                {
+                  "en": "Are the windows open? No, they aren't.",
+                  "es": "¿Están abiertas las ventanas? No."
+                }
+              ],
+              "exceptions": [
+                "Al responder a una pregunta con you sobre ti, cambia el pronombre a I. Si you se dirige a un grupo que incluye a quien responde, cambia a we."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "Yes, we're.",
+                  "correction": "Yes, we are.",
+                  "explanation": "En una respuesta afirmativa corta la forma final are queda sin contraer."
+                }
+              ]
+            }
+          ],
+          "exercises": [
+            {
+              "id": "exercise.be-workshop-we",
+              "concept_id": "concept.be-affirmative",
+              "kind": "choice",
+              "prompt": "Elige la forma de be: We ___ in the workshop.",
+              "explanation": "We concuerda con are. Am corresponde a I e is a la tercera persona del singular.",
+              "hints": [
+                "Localiza el pronombre sujeto."
+              ],
+              "options": [
+                {
+                  "id": "op-am",
+                  "text": "am"
+                },
+                {
+                  "id": "op-are",
+                  "text": "are"
+                },
+                {
+                  "id": "op-is",
+                  "text": "is"
+                }
+              ],
+              "correct_option_id": "op-are"
+            },
+            {
+              "id": "exercise.be-new-student-i",
+              "concept_id": "concept.be-affirmative",
+              "kind": "gap",
+              "prompt": "Completa con una forma completa de be: I ___ a new student.",
+              "explanation": "I selecciona am en el presente de be.",
+              "hints": [
+                "Identifica la primera persona."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "am"
+              ]
+            },
+            {
+              "id": "exercise.be-age-clara",
+              "concept_id": "concept.be-affirmative",
+              "kind": "translation",
+              "prompt": "Traduce «Clara tiene veinte años». Empieza con Clara y expresa la edad con el número en palabras.",
+              "explanation": "En inglés se usa is para la edad de Clara. Years old puede omitirse si el número ya se interpreta como edad.",
+              "hints": [
+                "Piensa en la diferencia entre tiene y la forma inglesa de be."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "Clara is twenty years old.",
+                "Clara is twenty.",
+                "Clara’s twenty years old.",
+                "Clara’s twenty."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.be-mechanic-location",
+              "concept_id": "concept.be-affirmative",
+              "kind": "order",
+              "prompt": "Ordena una afirmación para decir que el mecánico está en el patio.",
+              "explanation": "The mechanic es un sujeto singular y exige is.",
+              "hints": [
+                "Forma el sujeto con el artículo y el oficio."
+              ],
+              "tokens": [
+                {
+                  "id": "tok-yard",
+                  "text": "yard"
+                },
+                {
+                  "id": "tok-in",
+                  "text": "in"
+                },
+                {
+                  "id": "tok-mechanic",
+                  "text": "mechanic"
+                },
+                {
+                  "id": "tok-the",
+                  "text": "The"
+                },
+                {
+                  "id": "tok-is",
+                  "text": "is"
+                },
+                {
+                  "id": "tok-the-2",
+                  "text": "the"
+                },
+                {
+                  "id": "tok-period",
+                  "text": "."
+                }
+              ],
+              "orders": [
+                [
+                  "tok-the",
+                  "tok-mechanic",
+                  "tok-is",
+                  "tok-in",
+                  "tok-the-2",
+                  "tok-yard",
+                  "tok-period"
+                ]
+              ]
+            },
+            {
+              "id": "exercise.be-feeling-cold",
+              "concept_id": "concept.be-affirmative",
+              "kind": "true_false",
+              "prompt": "¿Verdadero o falso? En I am cold, la forma am expresa cómo se siente quien habla.",
+              "explanation": "Am cold expresa un estado físico. En español suele traducirse como «tengo frío».",
+              "hints": [
+                "Lee la expresión como descripción de un estado."
+              ],
+              "options": [
+                {
+                  "id": "true",
+                  "text": "Verdadero"
+                },
+                {
+                  "id": "false",
+                  "text": "Falso"
+                }
+              ],
+              "correct_option_id": "true"
+            },
+            {
+              "id": "exercise.be-negative-single-i",
+              "concept_id": "concept.be-negative",
+              "kind": "choice",
+              "prompt": "¿Qué oración contraída significa «No estoy listo»?",
+              "explanation": "I’m not es la contracción usual de I am not. Am corresponde a I.",
+              "hints": [
+                "Une am a I y deja not aparte."
+              ],
+              "options": [
+                {
+                  "id": "op-m-not",
+                  "text": "I’m not ready."
+                },
+                {
+                  "id": "op-isn-t",
+                  "text": "I isn't ready."
+                },
+                {
+                  "id": "op-aren-t",
+                  "text": "I aren't ready."
+                }
+              ],
+              "correct_option_id": "op-m-not"
+            },
+            {
+              "id": "exercise.be-negative-bus",
+              "concept_id": "concept.be-negative",
+              "kind": "transform",
+              "prompt": "Pasa a negativa en presente y conserva las demás palabras: The bus is full.",
+              "explanation": "Not sigue a is. Puede aparecer separado o contraerse junto al verbo o al sujeto.",
+              "hints": [
+                "Niega is sin usar do."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "The bus is not full.",
+                "The bus isn’t full.",
+                "The bus’s not full."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.be-correct-lockers",
+              "concept_id": "concept.be-negative",
+              "kind": "correction",
+              "prompt": "Corrige la negación de The lockers don’t are clean. Mantén el sujeto, el adjetivo y el sentido.",
+              "explanation": "Be solo necesita not después de are. También se acepta aren’t.",
+              "hints": [
+                "Quita el auxiliar incompatible y niega la forma de be."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "The lockers are not clean.",
+                "The lockers aren’t clean."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.be-negative-office",
+              "concept_id": "concept.be-negative",
+              "kind": "order",
+              "prompt": "Ordena la oración: «Hoy no estamos en la oficina». Deja today al final.",
+              "explanation": "We are not es una afirmación negativa con be. Today al final indica el momento.",
+              "hints": [
+                "Empieza por we y coloca not después del verbo."
+              ],
+              "tokens": [
+                {
+                  "id": "tok-period",
+                  "text": "."
+                },
+                {
+                  "id": "tok-office",
+                  "text": "office"
+                },
+                {
+                  "id": "tok-at",
+                  "text": "at"
+                },
+                {
+                  "id": "tok-are",
+                  "text": "are"
+                },
+                {
+                  "id": "tok-we",
+                  "text": "We"
+                },
+                {
+                  "id": "tok-not",
+                  "text": "not"
+                },
+                {
+                  "id": "tok-the",
+                  "text": "the"
+                },
+                {
+                  "id": "tok-today",
+                  "text": "today"
+                }
+              ],
+              "orders": [
+                [
+                  "tok-we",
+                  "tok-are",
+                  "tok-not",
+                  "tok-at",
+                  "tok-the",
+                  "tok-office",
+                  "tok-today",
+                  "tok-period"
+                ]
+              ]
+            },
+            {
+              "id": "exercise.be-negative-contractions",
+              "concept_id": "concept.be-negative",
+              "kind": "true_false",
+              "prompt": "¿Verdadero o falso? She’s not online y She isn’t online pueden expresar el mismo estado.",
+              "explanation": "En las dos oraciones se niega is. Se contraen palabras distintas.",
+              "hints": [
+                "Desarrolla las dos contracciones."
+              ],
+              "options": [
+                {
+                  "id": "true",
+                  "text": "Verdadero"
+                },
+                {
+                  "id": "false",
+                  "text": "Falso"
+                }
+              ],
+              "correct_option_id": "true"
+            },
+            {
+              "id": "exercise.be-question-tickets",
+              "concept_id": "concept.be-question",
+              "kind": "gap",
+              "prompt": "Completa la pregunta de sí o no: ___ the tickets on the desk?",
+              "explanation": "Are se coloca delante del sujeto plural the tickets.",
+              "hints": [
+                "Mira si ticket está en singular o en plural."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "Are"
+              ]
+            },
+            {
+              "id": "exercise.be-question-quiet",
+              "concept_id": "concept.be-question",
+              "kind": "order",
+              "prompt": "Ordena una pregunta neutra de sí o no sobre la sala de lectura.",
+              "explanation": "Is va delante del sujeto singular the reading room.",
+              "hints": [
+                "En una pregunta con be, localiza primero el verbo."
+              ],
+              "tokens": [
+                {
+                  "id": "tok-question",
+                  "text": "?"
+                },
+                {
+                  "id": "tok-room",
+                  "text": "room"
+                },
+                {
+                  "id": "tok-the",
+                  "text": "the"
+                },
+                {
+                  "id": "tok-is",
+                  "text": "Is"
+                },
+                {
+                  "id": "tok-reading",
+                  "text": "reading"
+                },
+                {
+                  "id": "tok-quiet",
+                  "text": "quiet"
+                }
+              ],
+              "orders": [
+                [
+                  "tok-is",
+                  "tok-the",
+                  "tok-reading",
+                  "tok-room",
+                  "tok-quiet",
+                  "tok-question"
+                ]
+              ]
+            },
+            {
+              "id": "exercise.be-question-convert",
+              "concept_id": "concept.be-question",
+              "kind": "transform",
+              "prompt": "Convierte You are free after lunch en una pregunta neutra de sí o no. Mantén el resto al final.",
+              "explanation": "Are se adelanta delante de you. El complemento conserva su orden.",
+              "hints": [
+                "Invierte el sujeto y el verbo."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "Are you free after lunch?"
+              ],
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.be-question-age",
+              "concept_id": "concept.be-question",
+              "kind": "correction",
+              "prompt": "Pregunta la edad de tu hermano. Corrige How old does your brother be? sin cambiar How old ni el sujeto.",
+              "explanation": "El verbo principal es be. Con your brother usamos is y lo colocamos después de how old.",
+              "hints": [
+                "Elimina does y usa una forma de be."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "How old is your brother?"
+              ],
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.be-question-location",
+              "concept_id": "concept.be-question",
+              "kind": "translation",
+              "prompt": "Traduce «¿Dónde están las llaves de repuesto?». Usa where y the spare keys.",
+              "explanation": "Where pide una ubicación. Are aparece antes de the spare keys porque el sujeto es plural.",
+              "hints": [
+                "Empieza con la palabra interrogativa."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "Where are the spare keys?"
+              ],
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.be-short-yes-i",
+              "concept_id": "concept.be-short",
+              "kind": "choice",
+              "prompt": "Te preguntan Are you the new monitor? Elige la respuesta corta afirmativa.",
+              "explanation": "You pasa a I al responder sobre uno mismo. Am se mantiene completo en la respuesta afirmativa.",
+              "hints": [
+                "Responde en primera persona."
+              ],
+              "options": [
+                {
+                  "id": "op-yes-i-m",
+                  "text": "Yes, I’m."
+                },
+                {
+                  "id": "op-yes-i-am",
+                  "text": "Yes, I am."
+                },
+                {
+                  "id": "op-yes-i-is",
+                  "text": "Yes, I is."
+                }
+              ],
+              "correct_option_id": "op-yes-i-am"
+            },
+            {
+              "id": "exercise.be-short-no-they",
+              "concept_id": "concept.be-short",
+              "kind": "gap",
+              "prompt": "Are the windows open? Responde negativamente con una respuesta corta que empiece por No y use they.",
+              "explanation": "They retoma the windows. Tras No se aceptan are not y las dos contracciones de uso común con pronombre.",
+              "hints": [
+                "Indica que las ventanas no están abiertas sin repetir open."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "No, they are not.",
+                "No, they aren’t.",
+                "No, they’re not."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.be-short-affirmative-final",
+              "concept_id": "concept.be-short",
+              "kind": "true_false",
+              "prompt": "¿Verdadero o falso? Yes, she’s es la respuesta afirmativa corta estándar de Is she at home?",
+              "explanation": "En una respuesta afirmativa corta se usa Yes, she is. She’s puede aparecer si le sigue un complemento.",
+              "hints": [
+                "Comprueba qué queda al final de la respuesta."
+              ],
+              "options": [
+                {
+                  "id": "true",
+                  "text": "Verdadero"
+                },
+                {
+                  "id": "false",
+                  "text": "Falso"
+                }
+              ],
+              "correct_option_id": "false",
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.be-short-lift",
+              "concept_id": "concept.be-short",
+              "kind": "correction",
+              "prompt": "A «Is the lift in service?» alguien responde «Yes, it’s.». Corrige la respuesta corta afirmativa sin repetir in service.",
+              "explanation": "La forma completa is cierra la respuesta afirmativa corta.",
+              "hints": [
+                "Expande la contracción al final."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "Yes, it is."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.be-short-no-i",
+              "concept_id": "concept.be-short",
+              "kind": "choice",
+              "prompt": "Te preguntan Are you on duty? y no estás de guardia. Elige una respuesta corta negativa sobre ti.",
+              "explanation": "I am not se contrae como I’m not en inglés estándar. Am corresponde a I.",
+              "hints": [
+                "Elige la respuesta en primera persona."
+              ],
+              "options": [
+                {
+                  "id": "op-no-i-isn-t",
+                  "text": "No, I isn’t."
+                },
+                {
+                  "id": "op-no-i-aren-t",
+                  "text": "No, I aren’t."
+                },
+                {
+                  "id": "op-no-i-m-not",
+                  "text": "No, I’m not."
+                }
+              ],
+              "correct_option_id": "op-no-i-m-not"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "topic.present-simple",
+      "title": "Present Simple",
+      "lessons": [
+        {
+          "id": "lesson.present-simple-routines",
+          "title": "Rutinas y hechos con el presente simple",
+          "difficulty": "beginner",
+          "concepts": [
+            {
+              "id": "concept.simple-uses",
+              "title": "Hábitos, situaciones y hechos",
+              "explanation": "El presente simple de los verbos ordinarios describe rutinas, estados relativamente estables y hechos generales.",
+              "rules": [
+                "Sujeto + verbo base con I, you, we, they o un sujeto plural. He, she e it usan la forma de tercera persona.",
+                "Las expresiones every week y on Mondays ayudan a situar una rutina. Un hecho general puede aparecer sin expresión de tiempo."
+              ],
+              "examples": [
+                {
+                  "en": "We water the plants every Tuesday.",
+                  "es": "Regamos las plantas todos los martes."
+                },
+                {
+                  "en": "Salt dissolves in water.",
+                  "es": "La sal se disuelve en agua."
+                }
+              ],
+              "exceptions": [
+                "Para decir que alguien es o está de cierta manera, be tiene formas y preguntas propias, como She is ready y Is she ready?"
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "They collects textbooks.",
+                  "correction": "They collect textbooks.",
+                  "explanation": "Con they se usa la base collect."
+                }
+              ]
+            },
+            {
+              "id": "concept.simple-third-person",
+              "title": "Tercera persona del singular",
+              "explanation": "En afirmaciones, un sujeto singular equivalente a he, she o it cambia la forma del verbo ordinario.",
+              "rules": [
+                "La mayoría añade -s: read → reads. Terminaciones como -sh, -ch, -ss y -x suelen añadir -es: wash → washes, fix → fixes.",
+                "Consonante + y cambia a -ies: study → studies. Vocal + y añade -s: play → plays.",
+                "Aprende have → has, do → does y go → goes."
+              ],
+              "examples": [
+                {
+                  "en": "The guide studies new routes.",
+                  "es": "La guía estudia rutas nuevas."
+                },
+                {
+                  "en": "Mara goes by train.",
+                  "es": "Mara va en tren."
+                },
+                {
+                  "en": "My neighbor has a small workshop.",
+                  "es": "Mi vecino tiene un taller pequeño."
+                }
+              ],
+              "exceptions": [
+                "Be usa am/is/are. Tras el auxiliar does, el verbo ordinario recupera la forma base."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "Tomas studys at home.",
+                  "correction": "Tomas studies at home.",
+                  "explanation": "Después de consonante, study cambia de y a -ies."
+                }
+              ]
+            },
+            {
+              "id": "concept.simple-negation",
+              "title": "Negación con do y does",
+              "explanation": "El presente simple de los verbos ordinarios usa do o does para construir la negación.",
+              "rules": [
+                "I/you/we/they + do not (don't) + verbo base. He/she/it + does not (doesn't) + verbo base.",
+                "El auxiliar lleva la concordancia. Usa doesn’t have y doesn’t go aunque la afirmación use has o goes."
+              ],
+              "examples": [
+                {
+                  "en": "We don't print tickets at the door.",
+                  "es": "No imprimimos entradas en la puerta."
+                },
+                {
+                  "en": "The café doesn't open on Mondays.",
+                  "es": "La cafetería no abre los lunes."
+                }
+              ],
+              "exceptions": [
+                "Con be se coloca not después del propio verbo, como The café isn’t open."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "The café doesn't opens late.",
+                  "correction": "The café doesn’t open late.",
+                  "explanation": "Tras doesn’t se usa la base open."
+                }
+              ]
+            },
+            {
+              "id": "concept.simple-questions",
+              "title": "Preguntas y respuestas cortas",
+              "explanation": "Para preguntar por una rutina con un verbo ordinario, adelanta do o does.",
+              "rules": [
+                "Do/Does + sujeto + verbo base. Cierra la pregunta con un signo de interrogación.",
+                "Yes, + pronombre + do/does. No, + pronombre + do not/does not, con contracción opcional.",
+                "Be usa Am/Is/Are + sujeto. Compara Does your aunt work here? con Is your aunt here?"
+              ],
+              "examples": [
+                {
+                  "en": "Does the shuttle stop here? Yes, it does.",
+                  "es": "¿El transporte para aquí? Sí."
+                },
+                {
+                  "en": "Do they rehearse on Tuesdays? No, they don't.",
+                  "es": "¿Ensayan los martes? No."
+                }
+              ],
+              "exceptions": [
+                "En una pregunta informativa de sujeto como Who works here?, no se usa do en la forma afirmativa neutra."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "Does Maya works here?",
+                  "correction": "Does Maya work here?",
+                  "explanation": "Does marca la concordancia, así que sigue work."
+                }
+              ]
+            },
+            {
+              "id": "concept.simple-frequency",
+              "title": "Posición de los adverbios de frecuencia",
+              "explanation": "Always, usually, often, sometimes y never expresan con qué frecuencia ocurre algo. No representan porcentajes fijos.",
+              "rules": [
+                "En afirmaciones neutras, el adverbio suele ir antes del verbo ordinario: We often travel.",
+                "Con be como verbo principal, el adverbio suele colocarse después de am, is o are: We are often early.",
+                "Never ya expresa ausencia de frecuencia. En la forma estándar neutra, usa I never drive para «nunca manejo»."
+              ],
+              "examples": [
+                {
+                  "en": "I usually repair bikes on weekends.",
+                  "es": "Normalmente reparo bicicletas los fines de semana."
+                },
+                {
+                  "en": "The gallery is often quiet before noon.",
+                  "es": "La galería suele estar tranquila antes del mediodía."
+                }
+              ],
+              "exceptions": [
+                "Sometimes puede ir al principio o al final, según el énfasis. Las consignas de ordenación especifican la posición cuando importa."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "I don't never cycle to work.",
+                  "correction": "I never cycle to work.",
+                  "explanation": "Never basta para la negación estándar."
+                }
+              ]
+            }
+          ],
+          "exercises": [
+            {
+              "id": "exercise.simple-usage-routine",
+              "concept_id": "concept.simple-uses",
+              "kind": "choice",
+              "prompt": "¿Qué oración describe una rutina en presente simple?",
+              "explanation": "Every Thursday sitúa una acción repetida y reads está en presente simple.",
+              "hints": [
+                "Identifica la acción que se repite en la semana."
+              ],
+              "options": [
+                {
+                  "id": "op-leo-read-at-lunch-yesterday",
+                  "text": "Leo read at lunch yesterday."
+                },
+                {
+                  "id": "op-leo-reads-at-lunch-every-thursday",
+                  "text": "Leo reads at lunch every Thursday."
+                },
+                {
+                  "id": "op-leo-is-reading-at-lunch-right-now",
+                  "text": "Leo is reading at lunch right now."
+                }
+              ],
+              "correct_option_id": "op-leo-reads-at-lunch-every-thursday"
+            },
+            {
+              "id": "exercise.simple-usage-students",
+              "concept_id": "concept.simple-uses",
+              "kind": "gap",
+              "prompt": "Escribe el presente simple de carry: The students ___ notebooks to class.",
+              "explanation": "The students es plural, así que el verbo conserva la forma base carry.",
+              "hints": [
+                "Sustituye The students por they."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "carry"
+              ]
+            },
+            {
+              "id": "exercise.simple-usage-fact",
+              "concept_id": "concept.simple-uses",
+              "kind": "translation",
+              "prompt": "Traduce «El hielo se derrite con el calor». Usa Ice y el verbo melt. Expresa el calor con in the heat.",
+              "explanation": "El presente simple expresa un hecho general. Ice es singular y melt añade -s.",
+              "hints": [
+                "El sujeto es una sustancia y el verbo concuerda en singular."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "Ice melts in the heat."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.simple-usage-fact-or-habit",
+              "concept_id": "concept.simple-uses",
+              "kind": "true_false",
+              "prompt": "¿Verdadero o falso? The river flows into the bay puede expresar un hecho sin indicar una rutina.",
+              "explanation": "El presente simple sirve también para expresar hechos. Aquí describe el recorrido del río.",
+              "hints": [
+                "Pregunta si la frase necesita mencionar una repetición."
+              ],
+              "options": [
+                {
+                  "id": "true",
+                  "text": "Verdadero"
+                },
+                {
+                  "id": "false",
+                  "text": "Falso"
+                }
+              ],
+              "correct_option_id": "true"
+            },
+            {
+              "id": "exercise.simple-third-fix",
+              "concept_id": "concept.simple-third-person",
+              "kind": "choice",
+              "prompt": "Elige el presente simple de fix: My aunt ___ cameras at work.",
+              "explanation": "Fix termina en -x. Su forma de tercera persona es fixes.",
+              "hints": [
+                "Fíjate en la letra final del verbo."
+              ],
+              "options": [
+                {
+                  "id": "op-fix",
+                  "text": "fix"
+                },
+                {
+                  "id": "op-fixs",
+                  "text": "fixs"
+                },
+                {
+                  "id": "op-fixes",
+                  "text": "fixes"
+                },
+                {
+                  "id": "op-fixies",
+                  "text": "fixies"
+                }
+              ],
+              "correct_option_id": "op-fixes"
+            },
+            {
+              "id": "exercise.simple-third-study",
+              "concept_id": "concept.simple-third-person",
+              "kind": "gap",
+              "prompt": "Escribe el presente simple de study: Nora ___ design at night.",
+              "explanation": "En study hay consonante antes de y. En tercera persona cambia a studies.",
+              "hints": [
+                "Mira la letra anterior a la y."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "studies"
+              ]
+            },
+            {
+              "id": "exercise.simple-third-have",
+              "concept_id": "concept.simple-third-person",
+              "kind": "correction",
+              "prompt": "Corrige únicamente la forma de have: The building have a rear entrance.",
+              "explanation": "The building es singular. La forma afirmativa correspondiente es has.",
+              "hints": [
+                "Have tiene una forma irregular con he, she o it."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "The building has a rear entrance."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.simple-third-do-go",
+              "concept_id": "concept.simple-third-person",
+              "kind": "transform",
+              "prompt": "Cambia We por Ravi y ajusta solo lo necesario: We do the dishes before we go upstairs. Sustituye el segundo we por he.",
+              "explanation": "Do y go pasan a does y goes en las dos partes con sujeto singular.",
+              "hints": [
+                "Cada sujeto nuevo necesita su propia concordancia."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "Ravi does the dishes before he goes upstairs."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "advanced"
+            },
+            {
+              "id": "exercise.simple-negation-market",
+              "concept_id": "concept.simple-negation",
+              "kind": "choice",
+              "prompt": "Elige la forma negativa de presente: The market ___ sell books.",
+              "explanation": "The market es singular y el verbo principal conserva sell después de doesn’t.",
+              "hints": [
+                "Busca el auxiliar que concuerda con it."
+              ],
+              "options": [
+                {
+                  "id": "op-don-t",
+                  "text": "don’t"
+                },
+                {
+                  "id": "op-doesn-t",
+                  "text": "doesn’t"
+                },
+                {
+                  "id": "op-isn-t",
+                  "text": "isn’t"
+                },
+                {
+                  "id": "op-not",
+                  "text": "not"
+                }
+              ],
+              "correct_option_id": "op-doesn-t"
+            },
+            {
+              "id": "exercise.simple-negative-rotate",
+              "concept_id": "concept.simple-negation",
+              "kind": "transform",
+              "prompt": "Pasa a negativa y conserva el resto: They rotate the tires every spring.",
+              "explanation": "Do concuerda con they y rotate queda en su forma base.",
+              "hints": [
+                "Forma la negación delante del verbo principal."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "They do not rotate the tires every spring.",
+                "They don’t rotate the tires every spring."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.simple-negation-double-mark",
+              "concept_id": "concept.simple-negation",
+              "kind": "correction",
+              "prompt": "Corrige la forma de drives en My neighbor doesn’t drives to work. Puedes escribir el auxiliar contraído o desarrollado.",
+              "explanation": "Doesn’t ya marca la tercera persona. El verbo principal vuelve a drive.",
+              "hints": [
+                "Revisa qué palabra lleva la concordancia."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "My neighbor doesn’t drive to work.",
+                "My neighbor does not drive to work."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.simple-negation-be",
+              "concept_id": "concept.simple-negation",
+              "kind": "true_false",
+              "prompt": "¿Verdadero o falso? The hall doesn’t be noisy es la negación estándar de The hall is noisy.",
+              "explanation": "Con be se usa The hall is not noisy o The hall isn’t noisy.",
+              "hints": [
+                "Busca el verbo principal de la afirmación."
+              ],
+              "options": [
+                {
+                  "id": "true",
+                  "text": "Verdadero"
+                },
+                {
+                  "id": "false",
+                  "text": "Falso"
+                }
+              ],
+              "correct_option_id": "false",
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.simple-question-night-shift",
+              "concept_id": "concept.simple-questions",
+              "kind": "order",
+              "prompt": "Ordena una pregunta neutra de sí o no sobre los turnos nocturnos.",
+              "explanation": "Do va antes de you y work queda en forma base.",
+              "hints": [
+                "Empieza con el auxiliar de pregunta."
+              ],
+              "tokens": [
+                {
+                  "id": "tok-question",
+                  "text": "?"
+                },
+                {
+                  "id": "tok-night",
+                  "text": "night"
+                },
+                {
+                  "id": "tok-you",
+                  "text": "you"
+                },
+                {
+                  "id": "tok-do",
+                  "text": "Do"
+                },
+                {
+                  "id": "tok-work",
+                  "text": "work"
+                },
+                {
+                  "id": "tok-shifts",
+                  "text": "shifts"
+                }
+              ],
+              "orders": [
+                [
+                  "tok-do",
+                  "tok-you",
+                  "tok-work",
+                  "tok-night",
+                  "tok-shifts",
+                  "tok-question"
+                ]
+              ]
+            },
+            {
+              "id": "exercise.simple-question-convert",
+              "concept_id": "concept.simple-questions",
+              "kind": "transform",
+              "prompt": "Convierte The ferry leaves before sunrise en pregunta neutra de sí o no. Mantén la expresión de tiempo al final.",
+              "explanation": "The ferry requiere does. Leaves vuelve a la base leave.",
+              "hints": [
+                "Adelanta el auxiliar y revisa la forma de leaves."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "Does the ferry leave before sunrise?"
+              ],
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.simple-question-short",
+              "concept_id": "concept.simple-questions",
+              "kind": "choice",
+              "prompt": "Does Jo live nearby? Elige la respuesta afirmativa corta con she.",
+              "explanation": "Yes, she does retoma el auxiliar de la pregunta.",
+              "hints": [
+                "No necesitas repetir el verbo live."
+              ],
+              "options": [
+                {
+                  "id": "op-yes-she-is",
+                  "text": "Yes, she is."
+                },
+                {
+                  "id": "op-yes-she-does",
+                  "text": "Yes, she does."
+                },
+                {
+                  "id": "op-yes-she-do",
+                  "text": "Yes, she do."
+                }
+              ],
+              "correct_option_id": "op-yes-she-does"
+            },
+            {
+              "id": "exercise.simple-question-short-negative",
+              "concept_id": "concept.simple-questions",
+              "kind": "gap",
+              "prompt": "Do the twins paint at home? Responde negativamente con No y el pronombre they, sin repetir el verbo paint.",
+              "explanation": "The twins equivale a they. En la respuesta corta negativa se conserva don’t o do not.",
+              "hints": [
+                "El sujeto incluye dos personas."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "No, they don’t.",
+                "No, they do not."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.simple-frequency-often",
+              "concept_id": "concept.simple-frequency",
+              "kind": "order",
+              "prompt": "Ordena una afirmación neutra para decir que a menudo remiendas tus calcetines. Coloca often delante del verbo principal.",
+              "explanation": "Often suele colocarse antes de un verbo ordinario como mend.",
+              "hints": [
+                "Empieza con el sujeto y después decide dónde va la frecuencia."
+              ],
+              "tokens": [
+                {
+                  "id": "tok-period",
+                  "text": "."
+                },
+                {
+                  "id": "tok-my",
+                  "text": "my"
+                },
+                {
+                  "id": "tok-often",
+                  "text": "often"
+                },
+                {
+                  "id": "tok-i",
+                  "text": "I"
+                },
+                {
+                  "id": "tok-mend",
+                  "text": "mend"
+                },
+                {
+                  "id": "tok-socks",
+                  "text": "socks"
+                }
+              ],
+              "orders": [
+                [
+                  "tok-i",
+                  "tok-often",
+                  "tok-mend",
+                  "tok-my",
+                  "tok-socks",
+                  "tok-period"
+                ]
+              ]
+            },
+            {
+              "id": "exercise.simple-frequency-be",
+              "concept_id": "concept.simple-frequency",
+              "kind": "transform",
+              "prompt": "Añade usually justo después de be: The side door is locked.",
+              "explanation": "Con be, usually suele ir después de la forma conjugada is.",
+              "hints": [
+                "Coloca la frecuencia después de is."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "The side door is usually locked."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.simple-frequency-never",
+              "concept_id": "concept.simple-frequency",
+              "kind": "translation",
+              "prompt": "Traduce «Nunca perdemos el tren» con we, miss, the train y never. Pon never antes del verbo principal.",
+              "explanation": "Never ya significa «nunca». Se coloca antes de miss sin añadir don’t.",
+              "hints": [
+                "Piensa si hace falta un auxiliar negativo."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "We never miss the train."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.simple-frequency-position",
+              "concept_id": "concept.simple-frequency",
+              "kind": "true_false",
+              "prompt": "¿Verdadero o falso? Sometimes puede ir al inicio en Sometimes we walk home.",
+              "explanation": "Sometimes admite varias posiciones. Al inicio enmarca la frecuencia de toda la oración.",
+              "hints": [
+                "Observa si el sujeto sigue precediendo al verbo."
+              ],
+              "options": [
+                {
+                  "id": "true",
+                  "text": "Verdadero"
+                },
+                {
+                  "id": "false",
+                  "text": "Falso"
+                }
+              ],
+              "correct_option_id": "true",
+              "difficulty": "intermediate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "topic.prepositions",
+      "title": "Prepositions of Time and Place",
+      "lessons": [
+        {
+          "id": "lesson.prepositions-time",
+          "title": "Cuándo: calendario y horas",
+          "difficulty": "beginner",
+          "concepts": [
+            {
+              "id": "concept.prep-time-calendar",
+              "title": "Tiempo de calendario: in y on",
+              "explanation": "Muchas expresiones de tiempo forman una escala desde periodos amplios hasta días concretos.",
+              "rules": [
+                "In + mes, año, estación o parte general del día: in April, in 2028, in winter, in the afternoon.",
+                "On + día, fecha o parte de un día concreto: on Sunday, on 12 May, on Friday afternoon."
+              ],
+              "examples": [
+                {
+                  "en": "We book the cabin in October.",
+                  "es": "Reservamos la cabaña en octubre."
+                },
+                {
+                  "en": "The next rehearsal is on 6 June.",
+                  "es": "El próximo ensayo es el 6 de junio."
+                }
+              ],
+              "exceptions": [
+                "Se suele omitir la preposición antes de next, last, this o every en expresiones como next Friday y every Tuesday."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "The rehearsal is in Tuesday afternoon.",
+                  "correction": "The rehearsal is on Tuesday afternoon.",
+                  "explanation": "Tuesday afternoon identifica una parte de un día concreto."
+                }
+              ]
+            },
+            {
+              "id": "concept.prep-time-point",
+              "title": "Horas y expresiones de tiempo con at",
+              "explanation": "At sitúa un momento como punto en el tiempo. Algunas expresiones de uso frecuente se aprenden como unidad.",
+              "rules": [
+                "At + hora o punto como noon y midnight. At night se usa para hablar de la noche en general.",
+                "Para «el fin de semana» usa at the weekend, habitual en Reino Unido, u on the weekend, habitual en EE. UU. Un fin de semana específico puede llevar on en ambas variedades."
+              ],
+              "examples": [
+                {
+                  "en": "The night bus leaves at midnight.",
+                  "es": "El autobús nocturno sale a medianoche."
+                },
+                {
+                  "en": "They practice at night.",
+                  "es": "Practican por la noche."
+                }
+              ],
+              "exceptions": [
+                "In the night es posible cuando algo ocurre durante una noche concreta. On Saturday night identifica una noche por su día."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "The market closes on six.",
+                  "correction": "The market closes at six.",
+                  "explanation": "Six expresa una hora y se combina con at."
+                }
+              ]
+            }
+          ],
+          "exercises": [
+            {
+              "id": "exercise.prep-time-rehearsal",
+              "concept_id": "concept.prep-time-calendar",
+              "kind": "choice",
+              "prompt": "La fecha del ensayo ya está fijada. Completa The rehearsal is ___ 14 March.",
+              "explanation": "Una fecha concreta lleva on. In se usa con March si no especificamos día.",
+              "hints": [
+                "Ya sabes el día del mes."
+              ],
+              "options": [
+                {
+                  "id": "op-on",
+                  "text": "on"
+                },
+                {
+                  "id": "op-in",
+                  "text": "in"
+                },
+                {
+                  "id": "op-at",
+                  "text": "at"
+                }
+              ],
+              "correct_option_id": "op-on"
+            },
+            {
+              "id": "exercise.prep-time-festival",
+              "concept_id": "concept.prep-time-calendar",
+              "kind": "gap",
+              "prompt": "Completa con in, on o at: Our film festival starts ___ September.",
+              "explanation": "September es un mes sin día concreto. Se usa in.",
+              "hints": [
+                "Distingue el mes por sí solo de una fecha."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "in"
+              ]
+            },
+            {
+              "id": "exercise.prep-time-friday-morning",
+              "concept_id": "concept.prep-time-calendar",
+              "kind": "correction",
+              "prompt": "Corrige únicamente la preposición: The office opens in Friday morning.",
+              "explanation": "Friday morning identifica una mañana concreta y lleva on.",
+              "hints": [
+                "El día de la semana delimita la mañana."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "The office opens on Friday morning."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.prep-time-next-monday",
+              "concept_id": "concept.prep-time-calendar",
+              "kind": "true_false",
+              "prompt": "¿Verdadero o falso? La frase Let’s meet next Monday necesita on antes de next Monday en el inglés estándar neutro.",
+              "explanation": "Next Monday puede funcionar sin preposición.",
+              "hints": [
+                "Piensa si next ya identifica la fecha."
+              ],
+              "options": [
+                {
+                  "id": "true",
+                  "text": "Verdadero"
+                },
+                {
+                  "id": "false",
+                  "text": "Falso"
+                }
+              ],
+              "correct_option_id": "false",
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.prep-time-clock",
+              "concept_id": "concept.prep-time-point",
+              "kind": "gap",
+              "prompt": "El tren sale a las 7:35. Escribe la preposición: The train leaves ___ 7:35.",
+              "explanation": "At marca la hora precisa de la salida.",
+              "hints": [
+                "Lee 7:35 como un punto de horario."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "at"
+              ]
+            },
+            {
+              "id": "exercise.prep-time-weekend",
+              "concept_id": "concept.prep-time-point",
+              "kind": "gap",
+              "prompt": "Completa la oración entera con la preposición habitual de EE. UU. para «el fin de semana»: I cook ___ the weekend.",
+              "explanation": "On the weekend es habitual en inglés estadounidense. La variante at the weekend se asocia especialmente con el británico.",
+              "hints": [
+                "La consigna especifica la variedad."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "I cook on the weekend."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.prep-time-night",
+              "concept_id": "concept.prep-time-point",
+              "kind": "order",
+              "prompt": "Ordena «El puente se ilumina por la noche». Deja la expresión temporal al final.",
+              "explanation": "At night se usa para la noche como momento habitual.",
+              "hints": [
+                "Trata la expresión para «por la noche» como unidad."
+              ],
+              "tokens": [
+                {
+                  "id": "tok-night",
+                  "text": "night"
+                },
+                {
+                  "id": "tok-up",
+                  "text": "up"
+                },
+                {
+                  "id": "tok-bridge",
+                  "text": "bridge"
+                },
+                {
+                  "id": "tok-the",
+                  "text": "The"
+                },
+                {
+                  "id": "tok-lights",
+                  "text": "lights"
+                },
+                {
+                  "id": "tok-at",
+                  "text": "at"
+                },
+                {
+                  "id": "tok-period",
+                  "text": "."
+                }
+              ],
+              "orders": [
+                [
+                  "tok-the",
+                  "tok-bridge",
+                  "tok-lights",
+                  "tok-up",
+                  "tok-at",
+                  "tok-night",
+                  "tok-period"
+                ]
+              ]
+            },
+            {
+              "id": "exercise.prep-time-noon",
+              "concept_id": "concept.prep-time-point",
+              "kind": "translation",
+              "prompt": "Traduce «La tienda cierra al mediodía». Usa The shop, el verbo close y noon.",
+              "explanation": "At introduce noon como punto del día. Closes concuerda con el sujeto singular.",
+              "hints": [
+                "Mediodía funciona como una hora puntual."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "The shop closes at noon."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            }
+          ]
+        },
+        {
+          "id": "lesson.prepositions-place",
+          "title": "Dónde: lugares y relaciones espaciales",
+          "difficulty": "beginner",
+          "concepts": [
+            {
+              "id": "concept.prep-place-point",
+              "title": "Ubicación: in, on y at",
+              "explanation": "Elige la preposición según cómo presentas el lugar. Un mismo sitio puede entenderse como un espacio interior o como un punto de referencia.",
+              "rules": [
+                "In + lugar entendido como interior o zona: in the drawer, in Lisbon.",
+                "On + superficie con contacto: on the table, on the wall. At + punto de referencia, dirección o lugar de cita: at the entrance.",
+                "Con muchos medios de transporte se dice on a bus, on a train y on a plane. Con un automóvil particular suele usarse in a car."
+              ],
+              "examples": [
+                {
+                  "en": "The receipt is in the folder.",
+                  "es": "El recibo está dentro de la carpeta."
+                },
+                {
+                  "en": "The map is on the wall.",
+                  "es": "El mapa está en la pared."
+                },
+                {
+                  "en": "Meet me at the fountain.",
+                  "es": "Nos vemos en la fuente."
+                }
+              ],
+              "exceptions": [
+                "At the café presenta el café como un lugar de encuentro. In the café especifica que alguien está dentro."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "The notice is in the wall.",
+                  "correction": "The notice is on the wall.",
+                  "explanation": "Un aviso pegado a la superficie va on the wall."
+                }
+              ]
+            },
+            {
+              "id": "concept.prep-place-vertical",
+              "title": "Relaciones verticales: under, above y below",
+              "explanation": "Estas preposiciones ubican un elemento con respecto a otro. Elige según la relación que quieras destacar.",
+              "rules": [
+                "Under suele indicar que algo está debajo o cubierto por otra cosa. Above indica un nivel superior y below uno inferior.",
+                "Above y below son habituales con niveles o escalas como sea level y fixed marks."
+              ],
+              "examples": [
+                {
+                  "en": "The spare mat is under the bed.",
+                  "es": "El tapete de repuesto está debajo de la cama."
+                },
+                {
+                  "en": "The thermometer reads ten degrees below zero.",
+                  "es": "El termómetro marca diez grados bajo cero."
+                },
+                {
+                  "en": "The shelf is above the sink.",
+                  "es": "La repisa está encima del fregadero."
+                }
+              ],
+              "exceptions": [
+                "Los usos pueden solaparse. Above the desk y over the desk pueden describir algo más alto que el escritorio. El contexto y la consigna delimitan la relación que practicamos."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "The temperature is five degrees under zero.",
+                  "correction": "The temperature is five degrees below zero.",
+                  "explanation": "Below zero es la expresión habitual en esta escala de temperatura."
+                }
+              ]
+            },
+            {
+              "id": "concept.prep-place-relative",
+              "title": "Orientación y proximidad",
+              "explanation": "Estas preposiciones describen la posición de algo tomando como referencia objetos, edificios o personas.",
+              "rules": [
+                "Behind indica detrás. In front of indica delante. Between sitúa algo entre referentes diferenciados.",
+                "Next to significa al lado de. Near indica cerca y no exige que dos lugares sean contiguos."
+              ],
+              "examples": [
+                {
+                  "en": "The bike rack is behind the library.",
+                  "es": "El estacionamiento de bicicletas está detrás de la biblioteca."
+                },
+                {
+                  "en": "A bench stands between the two trees.",
+                  "es": "Hay un banco entre los dos árboles."
+                },
+                {
+                  "en": "The pharmacy is near the station.",
+                  "es": "La farmacia está cerca de la estación."
+                }
+              ],
+              "exceptions": [
+                "Between puede usarse con más de dos referentes si se consideran por separado. Among sitúa algo en medio de un grupo."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "The bench is between of the trees.",
+                  "correction": "The bench is between the trees.",
+                  "explanation": "Between introduce su complemento directamente."
+                }
+              ]
+            }
+          ],
+          "exercises": [
+            {
+              "id": "exercise.prep-place-wall",
+              "concept_id": "concept.prep-place-point",
+              "kind": "choice",
+              "prompt": "El cartel está pegado a la superficie. Completa The poster is ___ the wall.",
+              "explanation": "On sitúa el cartel sobre la superficie de la pared.",
+              "hints": [
+                "Piensa en contacto con una superficie."
+              ],
+              "options": [
+                {
+                  "id": "op-in",
+                  "text": "in"
+                },
+                {
+                  "id": "op-at",
+                  "text": "at"
+                },
+                {
+                  "id": "op-on",
+                  "text": "on"
+                }
+              ],
+              "correct_option_id": "op-on"
+            },
+            {
+              "id": "exercise.prep-place-zipper-pocket",
+              "concept_id": "concept.prep-place-point",
+              "kind": "gap",
+              "prompt": "Las llaves quedaron dentro de un bolsillo cerrado. Completa con in, on o at: The keys are ___ the pocket.",
+              "explanation": "In expresa el interior del bolsillo.",
+              "hints": [
+                "Imagina el bolsillo como un recipiente."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "in"
+              ]
+            },
+            {
+              "id": "exercise.prep-place-entrance",
+              "concept_id": "concept.prep-place-point",
+              "kind": "translation",
+              "prompt": "Traduce «Encontrémonos en la entrada». Usa Let’s meet y the entrance como punto de cita.",
+              "explanation": "At the entrance presenta la entrada como punto de referencia para encontrarse.",
+              "hints": [
+                "La frase no dice que alguien esté dentro del edificio."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "Let's meet at the entrance."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.prep-place-bus",
+              "concept_id": "concept.prep-place-point",
+              "kind": "choice",
+              "prompt": "Ya estamos a bordo del autobús. Elige la expresión idiomática habitual: We’re ___ the bus.",
+              "explanation": "On the bus expresa que viajamos a bordo. Para un automóvil particular se suele decir in the car.",
+              "hints": [
+                "Piensa en un transporte público donde se dice a bordo."
+              ],
+              "options": [
+                {
+                  "id": "op-at",
+                  "text": "at"
+                },
+                {
+                  "id": "op-into",
+                  "text": "into"
+                },
+                {
+                  "id": "op-on",
+                  "text": "on"
+                }
+              ],
+              "correct_option_id": "op-on",
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.prep-vertical-sea-level",
+              "concept_id": "concept.prep-place-vertical",
+              "kind": "choice",
+              "prompt": "El pueblo está a una altitud inferior al nivel del mar. Elige la expresión habitual: The town is ___ sea level.",
+              "explanation": "Below sea level describe una altitud inferior respecto de ese nivel.",
+              "hints": [
+                "La altitud se compara con una escala."
+              ],
+              "options": [
+                {
+                  "id": "op-above",
+                  "text": "above"
+                },
+                {
+                  "id": "op-below",
+                  "text": "below"
+                },
+                {
+                  "id": "op-on",
+                  "text": "on"
+                },
+                {
+                  "id": "op-between",
+                  "text": "between"
+                }
+              ],
+              "correct_option_id": "op-below"
+            },
+            {
+              "id": "exercise.prep-vertical-above",
+              "concept_id": "concept.prep-place-vertical",
+              "kind": "gap",
+              "prompt": "La marca de la pared estaba a 120 cm del suelo. El cuadro está a 145 cm. Completa con above o below: The picture is ___ the mark.",
+              "explanation": "145 cm está a un nivel superior a 120 cm, de modo que usamos above.",
+              "hints": [
+                "Compara las dos alturas."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "above"
+              ]
+            },
+            {
+              "id": "exercise.prep-vertical-cat",
+              "concept_id": "concept.prep-place-vertical",
+              "kind": "order",
+              "prompt": "Ordena una afirmación: «El gato está debajo de la silla».",
+              "explanation": "Under the chair sitúa al gato debajo de la silla.",
+              "hints": [
+                "Primero identifica el sujeto y el verbo."
+              ],
+              "tokens": [
+                {
+                  "id": "tok-chair",
+                  "text": "chair"
+                },
+                {
+                  "id": "tok-under",
+                  "text": "under"
+                },
+                {
+                  "id": "tok-cat",
+                  "text": "cat"
+                },
+                {
+                  "id": "tok-the",
+                  "text": "The"
+                },
+                {
+                  "id": "tok-is",
+                  "text": "is"
+                },
+                {
+                  "id": "tok-the-2",
+                  "text": "the"
+                },
+                {
+                  "id": "tok-period",
+                  "text": "."
+                }
+              ],
+              "orders": [
+                [
+                  "tok-the",
+                  "tok-cat",
+                  "tok-is",
+                  "tok-under",
+                  "tok-the-2",
+                  "tok-chair",
+                  "tok-period"
+                ]
+              ]
+            },
+            {
+              "id": "exercise.prep-vertical-change-level",
+              "concept_id": "concept.prep-place-vertical",
+              "kind": "transform",
+              "prompt": "Cambia únicamente la preposición para expresar una altura mayor que la referencia: The label is below the line. Usa su opuesto directo.",
+              "explanation": "Above es el opuesto directo de below en una escala vertical.",
+              "hints": [
+                "Busca la palabra que indica un nivel superior."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "The label is above the line."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.prep-relative-between",
+              "concept_id": "concept.prep-place-relative",
+              "kind": "gap",
+              "prompt": "La panadería queda en medio de dos locales. Completa con una sola palabra: The bakery is ___ the bank and the café.",
+              "explanation": "Between relaciona la panadería con los dos puntos identificados.",
+              "hints": [
+                "Hay un local a cada lado de la panadería."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "between"
+              ]
+            },
+            {
+              "id": "exercise.prep-relative-correct-front",
+              "concept_id": "concept.prep-place-relative",
+              "kind": "correction",
+              "prompt": "Corrige la expresión destacada: The taxi stops «in front the hotel». Mantén toda la oración y corrige solo la expresión.",
+              "explanation": "La locución completa es in front of. Of introduce the hotel.",
+              "hints": [
+                "La locución tiene tres palabras."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "The taxi stops in front of the hotel."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.prep-relative-change-side",
+              "concept_id": "concept.prep-place-relative",
+              "kind": "transform",
+              "prompt": "Cambia behind por su opuesto directo de tres palabras y conserva el resto: The entrance is behind the statue.",
+              "explanation": "In front of sitúa la entrada delante de la estatua.",
+              "hints": [
+                "Indica el lado opuesto respecto de la estatua."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "The entrance is in front of the statue."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.prep-relative-near",
+              "concept_id": "concept.prep-place-relative",
+              "kind": "true_false",
+              "prompt": "¿Verdadero o falso? Near y next to siempre implican la misma distancia.",
+              "explanation": "Near admite una distancia corta. Next to sitúa un lugar justo al lado de otro.",
+              "hints": [
+                "Un lugar a dos calles todavía puede estar cerca."
+              ],
+              "options": [
+                {
+                  "id": "true",
+                  "text": "Verdadero"
+                },
+                {
+                  "id": "false",
+                  "text": "Falso"
+                }
+              ],
+              "correct_option_id": "false",
+              "difficulty": "intermediate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "topic.wh-questions",
+      "title": "WH-Questions",
+      "lessons": [
+        {
+          "id": "lesson.wh-information",
+          "title": "Preguntar por información, una elección o una cantidad",
+          "difficulty": "beginner",
+          "concepts": [
+            {
+              "id": "concept.wh-information",
+              "title": "What, where, when y why",
+              "explanation": "Estas preguntas piden un dato. El tipo de información buscada ayuda a elegir la palabra interrogativa.",
+              "rules": [
+                "What pregunta qué o cuál en un campo abierto. Where pregunta dónde. When pregunta cuándo. Why pregunta por un motivo.",
+                "En preguntas directas con un verbo ordinario: palabra interrogativa + do/does + sujeto + verbo base + ?, cuando la palabra interrogativa no es el sujeto."
+              ],
+              "examples": [
+                {
+                  "en": "Where does the path end?",
+                  "es": "¿Dónde termina el sendero?"
+                },
+                {
+                  "en": "Why do you carry a flashlight?",
+                  "es": "¿Por qué llevas una linterna?"
+                },
+                {
+                  "en": "When does the studio close?",
+                  "es": "¿Cuándo cierra el estudio?"
+                }
+              ],
+              "exceptions": [
+                "Con be usa su propia inversión, como Where is the studio? Para respuestas a why, because suele introducir una razón."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "Where do you lives?",
+                  "correction": "Where do you live?",
+                  "explanation": "El auxiliar do va seguido del verbo principal en forma base."
+                }
+              ]
+            },
+            {
+              "id": "concept.wh-selection",
+              "title": "Who, whose y which",
+              "explanation": "Usa who para identificar personas, whose para preguntar por el poseedor y which para elegir entre alternativas identificadas.",
+              "rules": [
+                "Who + be puede identificar a alguien: Who is the singer?",
+                "Whose puede acompañar a un nombre: Whose gloves are these? También puede ir solo: Whose are these?",
+                "Which es habitual con un conjunto de alternativas conocido. What suele abrir más el abanico."
+              ],
+              "examples": [
+                {
+                  "en": "Who is your climbing partner?",
+                  "es": "¿Quién es tu compañero de escalada?"
+                },
+                {
+                  "en": "Whose badge is this?",
+                  "es": "¿De quién es esta credencial?"
+                },
+                {
+                  "en": "Which route do you prefer, the river path or the hill path?",
+                  "es": "¿Qué ruta prefieres, la del río o la de la colina?"
+                }
+              ],
+              "exceptions": [
+                "En el habla, what también puede aparecer con opciones explícitas. Which suele señalar la selección de forma más directa. Whose y who’s suenan iguales en muchas variedades, pero who’s abrevia who is o who has."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "Who's shoes are these?",
+                  "correction": "Whose shoes are these?",
+                  "explanation": "La pregunta pide el poseedor y por eso usa whose."
+                }
+              ]
+            },
+            {
+              "id": "concept.wh-how",
+              "title": "How, cantidad, frecuencia y duración",
+              "explanation": "How pregunta cómo se hace o cómo sucede algo. Con otras palabras pregunta por cantidades, frecuencia o duración.",
+              "rules": [
+                "How many + sustantivo contable plural. How much + sustantivo no contable. How much también pregunta por un precio.",
+                "How often pregunta con qué frecuencia. How long puede preguntar cuánto dura algo o, en otros contextos, cuánto mide."
+              ],
+              "examples": [
+                {
+                  "en": "How do you get to campus?",
+                  "es": "¿Cómo llegas al campus?"
+                },
+                {
+                  "en": "How much flour do we need?",
+                  "es": "¿Cuánta harina necesitamos?"
+                },
+                {
+                  "en": "How often do you check the mailbox?",
+                  "es": "¿Cada cuánto revisas el buzón?"
+                },
+                {
+                  "en": "How long does the repair take?",
+                  "es": "¿Cuánto tarda la reparación?"
+                }
+              ],
+              "exceptions": [
+                "El sentido depende de la pregunta: How long is the trail? suele pedir distancia. How long does the tour take? pide duración."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "How many rice do we need?",
+                  "correction": "How much rice do we need?",
+                  "explanation": "Rice se trata como no contable cuando se pregunta por una cantidad de arroz."
+                }
+              ]
+            }
+          ],
+          "exercises": [
+            {
+              "id": "exercise.wh-place-trail",
+              "concept_id": "concept.wh-information",
+              "kind": "choice",
+              "prompt": "Tu compañero responde At the old mill. ¿Qué palabra pide ese dato? ___ does the trail end?",
+              "explanation": "Where pregunta por un lugar. At the old mill señala el destino.",
+              "hints": [
+                "Identifica el tipo de información en la respuesta."
+              ],
+              "options": [
+                {
+                  "id": "op-when",
+                  "text": "When"
+                },
+                {
+                  "id": "op-why",
+                  "text": "Why"
+                },
+                {
+                  "id": "op-where",
+                  "text": "Where"
+                },
+                {
+                  "id": "op-what",
+                  "text": "What"
+                }
+              ],
+              "correct_option_id": "op-where"
+            },
+            {
+              "id": "exercise.wh-reason-bridge",
+              "concept_id": "concept.wh-information",
+              "kind": "gap",
+              "prompt": "Completa la pregunta con una palabra. La respuesta es Because the bridge is closed: ___ do we take the long route?",
+              "explanation": "Why pide la razón de tomar otra ruta. Because introduce esa razón.",
+              "hints": [
+                "Busca la palabra interrogativa que corresponde a una causa."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "Why"
+              ]
+            },
+            {
+              "id": "exercise.wh-time-ferry",
+              "concept_id": "concept.wh-information",
+              "kind": "translation",
+              "prompt": "Traduce «¿Cuándo sale el transbordador?». Usa when, the ferry y leave en presente simple.",
+              "explanation": "When pide un momento. Does concuerda con the ferry y deja leave en su forma base.",
+              "hints": [
+                "Luego de when va un auxiliar de presente."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "When does the ferry leave?"
+              ],
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.wh-what-recipe",
+              "concept_id": "concept.wh-information",
+              "kind": "transform",
+              "prompt": "Sustituye the soup por What y forma una pregunta directa: The cook tastes the soup before lunch. Conserva before lunch al final.",
+              "explanation": "What pregunta por el objeto. The cook sigue siendo el sujeto, de modo que se usa does y la base taste.",
+              "hints": [
+                "Conserva a quien prueba la comida como sujeto."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "What does the cook taste before lunch?"
+              ],
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.wh-possession-lunchbox",
+              "concept_id": "concept.wh-selection",
+              "kind": "choice",
+              "prompt": "La respuesta es Kim’s. Completa ___ lunchbox is on the shelf?",
+              "explanation": "Whose pregunta a quién pertenece la lonchera.",
+              "hints": [
+                "El dato buscado es el poseedor."
+              ],
+              "options": [
+                {
+                  "id": "op-who",
+                  "text": "Who"
+                },
+                {
+                  "id": "op-who-s",
+                  "text": "Who’s"
+                },
+                {
+                  "id": "op-whose",
+                  "text": "Whose"
+                },
+                {
+                  "id": "op-where",
+                  "text": "Where"
+                }
+              ],
+              "correct_option_id": "op-whose",
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.wh-which-helmet",
+              "concept_id": "concept.wh-selection",
+              "kind": "gap",
+              "prompt": "Completa con el interrogativo que señala explícitamente una elección entre los dos cascos: ___ helmet do you want, the blue one or the yellow one?",
+              "explanation": "Which señala la elección dentro de un conjunto identificado.",
+              "hints": [
+                "Las dos opciones ya aparecen en la pregunta."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "Which"
+              ]
+            },
+            {
+              "id": "exercise.wh-whose-headphones",
+              "concept_id": "concept.wh-selection",
+              "kind": "order",
+              "prompt": "Ordena la pregunta «¿De quién son estos audífonos?». Empieza con Whose headphones.",
+              "explanation": "Whose acompaña a headphones. Are va delante de these.",
+              "hints": [
+                "Construye primero el grupo interrogativo con headphones."
+              ],
+              "tokens": [
+                {
+                  "id": "tok-these",
+                  "text": "these"
+                },
+                {
+                  "id": "tok-headphones",
+                  "text": "headphones"
+                },
+                {
+                  "id": "tok-whose",
+                  "text": "Whose"
+                },
+                {
+                  "id": "tok-are",
+                  "text": "are"
+                },
+                {
+                  "id": "tok-question",
+                  "text": "?"
+                }
+              ],
+              "orders": [
+                [
+                  "tok-whose",
+                  "tok-headphones",
+                  "tok-are",
+                  "tok-these",
+                  "tok-question"
+                ]
+              ]
+            },
+            {
+              "id": "exercise.wh-whose-vs-whos",
+              "concept_id": "concept.wh-selection",
+              "kind": "correction",
+              "prompt": "Pregunta por el dueño de la batería. Corrige solo Who’s en Who’s battery is this?",
+              "explanation": "Whose pide el poseedor. Who’s abrevia who is o who has.",
+              "hints": [
+                "Comprueba si puedes expandir Who’s delante de battery."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "Whose battery is this?"
+              ],
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.wh-how-much-paint",
+              "concept_id": "concept.wh-how",
+              "kind": "choice",
+              "prompt": "Elige la pregunta para saber la cantidad de pintura que hace falta, sin preguntar el número de envases.",
+              "explanation": "Paint se usa como no contable en este contexto. How much pide su cantidad.",
+              "hints": [
+                "Observa qué sustantivo sigue al interrogativo de cantidad."
+              ],
+              "options": [
+                {
+                  "id": "op-how-many-paint-do-we-need",
+                  "text": "How many paint do we need?"
+                },
+                {
+                  "id": "op-how-often-do-we-paint",
+                  "text": "How often do we paint?"
+                },
+                {
+                  "id": "op-how-much-paint-do-we-need",
+                  "text": "How much paint do we need?"
+                }
+              ],
+              "correct_option_id": "op-how-much-paint-do-we-need"
+            },
+            {
+              "id": "exercise.wh-how-many-chairs",
+              "concept_id": "concept.wh-how",
+              "kind": "correction",
+              "prompt": "Corrige solo el interrogativo: How much chairs do we need? Quieres saber el número de sillas.",
+              "explanation": "Chairs es contable y plural. La cantidad se pregunta con how many.",
+              "hints": [
+                "Puedes contar las sillas una por una."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "How many chairs do we need?"
+              ],
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.wh-how-method",
+              "concept_id": "concept.wh-how",
+              "kind": "gap",
+              "prompt": "La respuesta es By bike. Escribe una palabra para completar ___ do you get to the lab?",
+              "explanation": "How pide el medio o la manera de llegar. By bike indica el medio.",
+              "hints": [
+                "La respuesta describe un modo de transporte."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "How"
+              ]
+            },
+            {
+              "id": "exercise.wh-long-and-often",
+              "concept_id": "concept.wh-how",
+              "kind": "true_false",
+              "prompt": "¿Verdadero o falso? How long does the lesson last? pregunta con qué frecuencia hay clase.",
+              "explanation": "How long pregunta por la duración en esta oración. Para frecuencia usamos how often.",
+              "hints": [
+                "El verbo last describe duración."
+              ],
+              "options": [
+                {
+                  "id": "true",
+                  "text": "Verdadero"
+                },
+                {
+                  "id": "false",
+                  "text": "Falso"
+                }
+              ],
+              "correct_option_id": "false",
+              "difficulty": "intermediate"
+            }
+          ]
+        },
+        {
+          "id": "lesson.wh-order",
+          "title": "Orden de preguntas y función del interrogativo",
+          "difficulty": "beginner",
+          "concepts": [
+            {
+              "id": "concept.wh-be-order",
+              "title": "Preguntas WH con be",
+              "explanation": "Cuando la pregunta pide un lugar o una característica y el sujeto ya se conoce, coloca la palabra interrogativa primero y adelanta be.",
+              "rules": [
+                "Palabra interrogativa + am/is/are + sujeto + resto + ?.",
+                "Ajusta be al sujeto: Where is the exit? y Where are the exits?"
+              ],
+              "examples": [
+                {
+                  "en": "Where are the chargers?",
+                  "es": "¿Dónde están los cargadores?"
+                },
+                {
+                  "en": "Why is the side gate closed?",
+                  "es": "¿Por qué está cerrada la puerta lateral?"
+                }
+              ],
+              "exceptions": [
+                "Si who es el sujeto, como en Who is at the gate?, no hay otro sujeto que mover. El orden de una pregunta indirecta es diferente, como en Do you know where the chargers are?"
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "Where the bus stop is?",
+                  "correction": "Where is the bus stop?",
+                  "explanation": "En la pregunta directa se coloca is delante de the bus stop."
+                }
+              ]
+            },
+            {
+              "id": "concept.wh-subject-object",
+              "title": "Preguntas de sujeto y de objeto",
+              "explanation": "Distingue entre preguntar quién realiza la acción y preguntar a quién o qué afecta la acción.",
+              "rules": [
+                "Pregunta por el sujeto en el presente afirmativo neutro: Who/What + verbo + resto + ?. En Who calls Leo?, who realiza la acción.",
+                "Pregunta por el objeto: Who/What + do/does + sujeto + verbo base + ?. En Who does Leo call?, Leo realiza la acción."
+              ],
+              "examples": [
+                {
+                  "en": "Who checks the instruments?",
+                  "es": "¿Quién revisa los instrumentos?"
+                },
+                {
+                  "en": "Who does Sara call after work?",
+                  "es": "¿A quién llama Sara después del trabajo?"
+                }
+              ],
+              "exceptions": [
+                "En una pregunta negativa de sujeto puede aparecer do, como en Who doesn’t have a ticket? Whom es una variante formal para el objeto. Los ejercicios que piden who lo indican."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "Who does fixes the lift?",
+                  "correction": "Who fixes the lift?",
+                  "explanation": "En esta pregunta neutra por el sujeto, who ocupa la posición de quien realiza la acción."
+                }
+              ]
+            }
+          ],
+          "exercises": [
+            {
+              "id": "exercise.wh-be-location",
+              "concept_id": "concept.wh-be-order",
+              "kind": "order",
+              "prompt": "Ordena la pregunta directa «¿Dónde están los micrófonos?».",
+              "explanation": "Where pregunta por el lugar. Are precede al sujeto plural the microphones.",
+              "hints": [
+                "Después de Where viene la forma de be."
+              ],
+              "tokens": [
+                {
+                  "id": "tok-microphones",
+                  "text": "microphones"
+                },
+                {
+                  "id": "tok-are",
+                  "text": "are"
+                },
+                {
+                  "id": "tok-where",
+                  "text": "Where"
+                },
+                {
+                  "id": "tok-the",
+                  "text": "the"
+                },
+                {
+                  "id": "tok-question",
+                  "text": "?"
+                }
+              ],
+              "orders": [
+                [
+                  "tok-where",
+                  "tok-are",
+                  "tok-the",
+                  "tok-microphones",
+                  "tok-question"
+                ]
+              ]
+            },
+            {
+              "id": "exercise.wh-be-reason-window",
+              "concept_id": "concept.wh-be-order",
+              "kind": "choice",
+              "prompt": "¿Qué pregunta directa explica que la respuesta sea Because the room is hot?",
+              "explanation": "Why is the window open? pregunta por la razón y respeta el orden de una interrogativa con be.",
+              "hints": [
+                "Busca el interrogativo de causa y la inversión de be."
+              ],
+              "options": [
+                {
+                  "id": "op-why-is-the-window-open",
+                  "text": "Why is the window open?"
+                },
+                {
+                  "id": "op-where-is-the-window",
+                  "text": "Where is the window?"
+                },
+                {
+                  "id": "op-why-does-the-window-be-open",
+                  "text": "Why does the window be open?"
+                }
+              ],
+              "correct_option_id": "op-why-is-the-window-open"
+            },
+            {
+              "id": "exercise.wh-be-direct-order",
+              "concept_id": "concept.wh-be-order",
+              "kind": "correction",
+              "prompt": "Corrige el orden para obtener una pregunta directa: Where the spare cable is?",
+              "explanation": "En una pregunta directa con where y be, is se coloca antes del sujeto.",
+              "hints": [
+                "Mueve el verbo antes de the spare cable."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "Where is the spare cable?"
+              ],
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.wh-be-meeting-time",
+              "concept_id": "concept.wh-be-order",
+              "kind": "translation",
+              "prompt": "Traduce «¿Cuándo es la reunión?». Usa when y the meeting con be.",
+              "explanation": "When pide el momento. Is precede al sujeto singular the meeting.",
+              "hints": [
+                "La pregunta usa be como verbo principal."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "When is the meeting?"
+              ],
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.wh-subject-actor",
+              "concept_id": "concept.wh-subject-object",
+              "kind": "true_false",
+              "prompt": "¿Verdadero o falso? En Who opens the shop?, who representa a quien realiza la acción.",
+              "explanation": "Who reemplaza al sujeto de opens. La pregunta pide identificar a la persona que abre la tienda.",
+              "hints": [
+                "Identifica quién abre la tienda."
+              ],
+              "options": [
+                {
+                  "id": "true",
+                  "text": "Verdadero"
+                },
+                {
+                  "id": "false",
+                  "text": "Falso"
+                }
+              ],
+              "correct_option_id": "true"
+            },
+            {
+              "id": "exercise.wh-who-object",
+              "concept_id": "concept.wh-subject-object",
+              "kind": "transform",
+              "prompt": "Lina invites Omar. Pregunta por la persona invitada. Usa who y conserva Lina como sujeto.",
+              "explanation": "Who pregunta por el objeto Omar. Does marca la tercera persona de Lina e invite queda en forma base.",
+              "hints": [
+                "La persona que invita sigue apareciendo en la pregunta."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "Who does Lina invite?"
+              ],
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.wh-who-subject",
+              "concept_id": "concept.wh-subject-object",
+              "kind": "transform",
+              "prompt": "Irene runs the workshop. Pregunta quién lo dirige. Usa who, una pregunta afirmativa neutra y las demás palabras de la frase.",
+              "explanation": "Who sustituye a Irene como sujeto. No hace falta do y runs conserva la tercera persona.",
+              "hints": [
+                "La persona que dirige es el dato desconocido."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "Who runs the workshop?"
+              ],
+              "difficulty": "advanced"
+            },
+            {
+              "id": "exercise.wh-what-object",
+              "concept_id": "concept.wh-subject-object",
+              "kind": "order",
+              "prompt": "Ordena una pregunta neutra para saber qué repara el técnico.",
+              "explanation": "What es el objeto desconocido. Does introduce al sujeto the technician y va seguido de la forma base fix.",
+              "hints": [
+                "Coloca el auxiliar antes del sujeto."
+              ],
+              "tokens": [
+                {
+                  "id": "tok-question",
+                  "text": "?"
+                },
+                {
+                  "id": "tok-technician",
+                  "text": "technician"
+                },
+                {
+                  "id": "tok-does",
+                  "text": "does"
+                },
+                {
+                  "id": "tok-what",
+                  "text": "What"
+                },
+                {
+                  "id": "tok-the",
+                  "text": "the"
+                },
+                {
+                  "id": "tok-fix",
+                  "text": "fix"
+                }
+              ],
+              "orders": [
+                [
+                  "tok-what",
+                  "tok-does",
+                  "tok-the",
+                  "tok-technician",
+                  "tok-fix",
+                  "tok-question"
+                ]
+              ],
+              "difficulty": "intermediate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "topic.quantifiers",
+      "title": "Some, Any, No and Every",
+      "lessons": [
+        {
+          "id": "lesson.quantifiers-amount",
+          "title": "Cantidades, ofrecimientos y negación",
+          "difficulty": "beginner",
+          "concepts": [
+            {
+              "id": "concept.quant-some",
+              "title": "Some: cantidad sin precisar, ofrecimientos y peticiones",
+              "explanation": "Some indica cierta cantidad o un número no especificado. Es frecuente en afirmaciones y también puede aparecer en preguntas.",
+              "rules": [
+                "Some + sustantivo contable plural o no contable: some apples, some soup.",
+                "En un ofrecimiento o una petición, some es natural si se ofrece o se espera cierta cantidad: Would you like some…? y Could I have some…?"
+              ],
+              "examples": [
+                {
+                  "en": "We packed some peaches for the trip.",
+                  "es": "Empacamos algunos duraznos para el viaje."
+                },
+                {
+                  "en": "Would you like some lemonade?",
+                  "es": "¿Te gustaría un poco de limonada?"
+                },
+                {
+                  "en": "Could I have some soap, please?",
+                  "es": "¿Podría darme un poco de jabón, por favor?"
+                }
+              ],
+              "exceptions": [
+                "Some puede preceder a un sustantivo contable singular con otro sentido, como some day («algún día»). Una pregunta neutral sobre si hay cantidad puede preferir any."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "I bought some a rice.",
+                  "correction": "I bought some rice.",
+                  "explanation": "Some acompaña directamente a rice. No añadimos a delante del sustantivo no contable."
+                }
+              ]
+            },
+            {
+              "id": "concept.quant-any",
+              "title": "Any: preguntas, negación y libre elección",
+              "explanation": "Any puede indicar cantidad indefinida cuando se pregunta o se niega. En afirmaciones también expresa que la elección es libre.",
+              "rules": [
+                "En preguntas neutrales o con not: any + contable plural o no contable. Do you have any batteries? We don’t have any spare parts.",
+                "Para indicar «cualquiera», any se admite en afirmaciones, incluso con un contable singular: You can take any seat."
+              ],
+              "examples": [
+                {
+                  "en": "Do you have any paper?",
+                  "es": "¿Tienes papel?"
+                },
+                {
+                  "en": "We don't have any glue.",
+                  "es": "No tenemos pegamento."
+                },
+                {
+                  "en": "You can borrow any helmet.",
+                  "es": "Puedes pedir prestado cualquier casco."
+                }
+              ],
+              "exceptions": [
+                "La afirmación I have any paper no expresa «tengo un poco de papel». Para ese sentido usamos some. Any adquiere libre elección en un contexto que lo permite."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "We don’t have any a key.",
+                  "correction": "We don’t have any keys.",
+                  "explanation": "Para hablar de llaves en general usa any keys, sin a."
+                }
+              ]
+            },
+            {
+              "id": "concept.quant-no",
+              "title": "No y not any",
+              "explanation": "No delante de un sustantivo expresa ausencia. Otra forma frecuente de expresar esa idea es negar el verbo y usar any.",
+              "rules": [
+                "Verbo sin not + no + sustantivo: We have no maps. Verbo con not + any + sustantivo: We do not have any maps.",
+                "Para expresar una sola negación en inglés estándar, evita combinar not con no o con un compuesto negativo como nothing."
+              ],
+              "examples": [
+                {
+                  "en": "The kiosk has no change.",
+                  "es": "El quiosco no tiene cambio."
+                },
+                {
+                  "en": "The kiosk doesn’t have any change.",
+                  "es": "El quiosco no tiene cambio."
+                }
+              ],
+              "exceptions": [
+                "El determinante «no» admite nombres singulares, plurales o no contables. Algunas variedades usan concordancia negativa. Esta lección trabaja la forma estándar."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "We don’t have no pencils.",
+                  "correction": "We don’t have any pencils.",
+                  "explanation": "Don’t ya aporta la negación. Aquí se usa any."
+                }
+              ]
+            }
+          ],
+          "exercises": [
+            {
+              "id": "exercise.quant-some-market",
+              "concept_id": "concept.quant-some",
+              "kind": "choice",
+              "prompt": "Compraste una cantidad sin indicar cuántas piezas. Completa I bought ___ oranges at the market.",
+              "explanation": "Some expresa una cantidad no especificada en esta afirmación. Any para libre elección cambiaría la idea.",
+              "hints": [
+                "La frase afirma que sí compraste naranjas."
+              ],
+              "options": [
+                {
+                  "id": "op-any",
+                  "text": "any"
+                },
+                {
+                  "id": "op-every",
+                  "text": "every"
+                },
+                {
+                  "id": "op-no",
+                  "text": "no"
+                },
+                {
+                  "id": "op-some",
+                  "text": "some"
+                }
+              ],
+              "correct_option_id": "op-some"
+            },
+            {
+              "id": "exercise.quant-some-request",
+              "concept_id": "concept.quant-some",
+              "kind": "order",
+              "prompt": "Ordena una petición cortés para pedir un poco de caldo.",
+              "explanation": "Could I have abre la petición. Some acompaña al sustantivo no contable broth.",
+              "hints": [
+                "Agrupa la cantidad con lo que estás pidiendo."
+              ],
+              "tokens": [
+                {
+                  "id": "tok-question",
+                  "text": "?"
+                },
+                {
+                  "id": "tok-some",
+                  "text": "some"
+                },
+                {
+                  "id": "tok-i",
+                  "text": "I"
+                },
+                {
+                  "id": "tok-could",
+                  "text": "Could"
+                },
+                {
+                  "id": "tok-have",
+                  "text": "have"
+                },
+                {
+                  "id": "tok-broth",
+                  "text": "broth"
+                }
+              ],
+              "orders": [
+                [
+                  "tok-could",
+                  "tok-i",
+                  "tok-have",
+                  "tok-some",
+                  "tok-broth",
+                  "tok-question"
+                ]
+              ]
+            },
+            {
+              "id": "exercise.quant-some-offer",
+              "concept_id": "concept.quant-some",
+              "kind": "translation",
+              "prompt": "Ofrece un poco de mermelada: «¿Te gustaría un poco de mermelada?». Usa Would you like, some y jam.",
+              "explanation": "En este ofrecimiento, some presenta una cantidad no especificada de jam.",
+              "hints": [
+                "Completa el grupo con el nombre de lo que ofreces."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "Would you like some jam?"
+              ],
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.quant-some-questions",
+              "concept_id": "concept.quant-some",
+              "kind": "true_false",
+              "prompt": "¿Verdadero o falso? Some puede usarse en una petición como Can I borrow some paper?",
+              "explanation": "Some es natural porque la persona pide una cantidad de papel. No todas las preguntas requieren any.",
+              "hints": [
+                "Pregunta si la persona ofrece o solicita una cantidad."
+              ],
+              "options": [
+                {
+                  "id": "true",
+                  "text": "Verdadero"
+                },
+                {
+                  "id": "false",
+                  "text": "Falso"
+                }
+              ],
+              "correct_option_id": "true",
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.quant-any-neutral",
+              "concept_id": "concept.quant-any",
+              "kind": "gap",
+              "prompt": "Pregunta neutral a la tienda por disponibilidad. Completa con some, any, no o every: Do you have ___ spare cables?",
+              "explanation": "Any es la opción neutral para preguntar si hay cables de repuesto, sin dar disponibilidad por hecha.",
+              "hints": [
+                "La persona aún no sabe si tienen cables."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "any"
+              ]
+            },
+            {
+              "id": "exercise.quant-any-free-choice",
+              "concept_id": "concept.quant-any",
+              "kind": "choice",
+              "prompt": "Hay que elegir un casillero y todos están disponibles. Completa You can use ___ locker you like.",
+              "explanation": "Any indica que se puede elegir cualquiera. Every abarcaría todos, en vez de uno a elección.",
+              "hints": [
+                "La persona puede escoger uno."
+              ],
+              "options": [
+                {
+                  "id": "op-some",
+                  "text": "some"
+                },
+                {
+                  "id": "op-any",
+                  "text": "any"
+                },
+                {
+                  "id": "op-every",
+                  "text": "every"
+                },
+                {
+                  "id": "op-no",
+                  "text": "no"
+                }
+              ],
+              "correct_option_id": "op-any",
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.quant-any-negative-supply",
+              "concept_id": "concept.quant-any",
+              "kind": "transform",
+              "prompt": "Pasa We have some tape a negativa con not y any. Conserva we, have y tape.",
+              "explanation": "Do not o don’t niega have. Any acompaña a tape en la negativa.",
+              "hints": [
+                "Coloca el auxiliar antes del verbo y cambia la cantidad."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "We do not have any tape.",
+                "We don’t have any tape."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.quant-any-positive",
+              "concept_id": "concept.quant-any",
+              "kind": "true_false",
+              "prompt": "¿Verdadero o falso? Any solo aparece en preguntas y en negativas.",
+              "explanation": "También puede indicar libre elección en afirmaciones como Pick any card o You can take any seat.",
+              "hints": [
+                "Piensa en situaciones donde ninguna opción está restringida."
+              ],
+              "options": [
+                {
+                  "id": "true",
+                  "text": "Verdadero"
+                },
+                {
+                  "id": "false",
+                  "text": "Falso"
+                }
+              ],
+              "correct_option_id": "false",
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.quant-no-warning",
+              "concept_id": "concept.quant-no",
+              "kind": "gap",
+              "prompt": "El aviso prohíbe estacionarse. Completa con una sola palabra en inglés: ___ parking.",
+              "explanation": "No parking es una advertencia habitual. No indica que no está permitido estacionarse.",
+              "hints": [
+                "La palabra que necesitas expresa ausencia o prohibición."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "No"
+              ]
+            },
+            {
+              "id": "exercise.quant-no-to-any",
+              "concept_id": "concept.quant-no",
+              "kind": "transform",
+              "prompt": "Reescribe The pantry has no milk con does not/doesn’t y any. Conserva pantry, have y milk.",
+              "explanation": "Doesn’t lleva la concordancia de the pantry y va seguido de la base have. Any se usa con esa negación.",
+              "hints": [
+                "Al cambiar has por una negativa con auxiliar, revisa la forma principal."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "The pantry doesn’t have any milk.",
+                "The pantry does not have any milk."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.quant-no-double-negative",
+              "concept_id": "concept.quant-no",
+              "kind": "correction",
+              "prompt": "Corrige la doble negación en We don’t have no markers. Conserva don’t o do not y mantén el sentido.",
+              "explanation": "Don’t ya niega have, por eso el determinante pasa a any.",
+              "hints": [
+                "Elige la palabra que acompaña al sustantivo cuando el verbo ya está negado."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "We don’t have any markers.",
+                "We do not have any markers."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.quant-no-at-checkout",
+              "concept_id": "concept.quant-no",
+              "kind": "translation",
+              "prompt": "Traduce «No tenemos recibos». Escribe We al comienzo, usa have y expresa la ausencia con no delante de receipts.",
+              "explanation": "No modifica receipts. Have se mantiene sin not en esta forma.",
+              "hints": [
+                "Coloca no junto al sustantivo plural."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "We have no receipts."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            }
+          ]
+        },
+        {
+          "id": "lesson.quantifiers-groups",
+          "title": "Cada miembro del grupo y los compuestos",
+          "difficulty": "beginner",
+          "concepts": [
+            {
+              "id": "concept.quant-every",
+              "title": "Every y la concordancia singular",
+              "explanation": "Every indica que se incluye a cada miembro de un conjunto. En cada caso se piensa en un miembro individual.",
+              "rules": [
+                "Every + sustantivo contable singular: every student. Si el grupo es el sujeto, el verbo concuerda en singular: Every student checks in.",
+                "Every day significa «todos los días». Everyday es un adjetivo que significa «cotidiano».",
+                "Compara You can choose any card con You must check every card. Any permite elegir. Every abarca todas."
+              ],
+              "examples": [
+                {
+                  "en": "Every locker has a number.",
+                  "es": "Cada casillero tiene un número."
+                },
+                {
+                  "en": "Mira feeds the cat every day.",
+                  "es": "Mira alimenta al gato todos los días."
+                }
+              ],
+              "exceptions": [
+                "En intervalos con un número se usa el sustantivo plural, como every two weeks. El pronombre de referencia puede ser they aunque el verbo con every + nombre singular siga en singular."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "Every players need a pass.",
+                  "correction": "Every player needs a pass.",
+                  "explanation": "Every va con player en singular y el sujeto exige needs."
+                }
+              ]
+            },
+            {
+              "id": "concept.quant-indefinite",
+              "title": "Compuestos: personas, cosas y lugares",
+              "explanation": "Los compuestos con some, any, no y every permiten hablar de personas, objetos o lugares sin nombrarlos.",
+              "rules": [
+                "Personas (-one / -body): someone/somebody, anyone/anybody, no one/nobody, everyone/everybody.",
+                "Cosas (-thing): something, anything, nothing, everything. Lugares (-where): somewhere, anywhere, nowhere, everywhere.",
+                "Como sujeto, un pronombre indefinido referido a personas o cosas suele llevar verbo singular: Everyone is here. Los compuestos de lugar suelen funcionar como adverbios.",
+                "Compara I didn’t find anything con I found nothing. Para el mismo sentido estándar, usa una sola negación."
+              ],
+              "examples": [
+                {
+                  "en": "Someone left an umbrella at the desk.",
+                  "es": "Alguien dejó un paraguas en el mostrador."
+                },
+                {
+                  "en": "Is anybody in the rehearsal room?",
+                  "es": "¿Hay alguien en la sala de ensayo?"
+                },
+                {
+                  "en": "We found nothing in the drawer.",
+                  "es": "No encontramos nada en el cajón."
+                },
+                {
+                  "en": "We looked everywhere for the ticket.",
+                  "es": "Buscamos la entrada por todas partes."
+                }
+              ],
+              "exceptions": [
+                "Someone y somebody son equivalentes en muchos contextos. No one se escribe separado y no-one es otra grafía admitida. Someone puede retomarse con they."
+              ],
+              "common_errors": [
+                {
+                  "incorrect": "I didn't see nobody.",
+                  "correction": "I didn’t see anybody.",
+                  "explanation": "La negación ya aparece en didn’t. Usa anybody en esta construcción estándar."
+                }
+              ]
+            }
+          ],
+          "exercises": [
+            {
+              "id": "exercise.quant-every-agreement",
+              "concept_id": "concept.quant-every",
+              "kind": "choice",
+              "prompt": "Completa Every cyclist ___ a light. Usa el presente simple de need.",
+              "explanation": "Con every, cyclist va en singular y el verbo se conjuga como needs.",
+              "hints": [
+                "Busca el verbo que concuerda con el sujeto singular."
+              ],
+              "options": [
+                {
+                  "id": "op-need",
+                  "text": "need"
+                },
+                {
+                  "id": "op-needing",
+                  "text": "needing"
+                },
+                {
+                  "id": "op-needs",
+                  "text": "needs"
+                },
+                {
+                  "id": "op-needes",
+                  "text": "needes"
+                }
+              ],
+              "correct_option_id": "op-needs"
+            },
+            {
+              "id": "exercise.quant-every-interval",
+              "concept_id": "concept.quant-every",
+              "kind": "translation",
+              "prompt": "Traduce «Limpiamos el filtro cada dos semanas». Usa We clean the filter y una expresión de frecuencia que empiece por every. Escribe two con letras.",
+              "explanation": "Every two weeks expresa un intervalo regular. Weeks va en plural por two.",
+              "hints": [
+                "Mantén la expresión de frecuencia al final e incluye every."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "We clean the filter every two weeks."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.quant-every-badge",
+              "concept_id": "concept.quant-every",
+              "kind": "order",
+              "prompt": "Ordena una afirmación que indique que cada visitante recibe una credencial.",
+              "explanation": "Every visitor es singular. Receives concuerda con ese sujeto.",
+              "hints": [
+                "Agrupa every con el nombre de la persona."
+              ],
+              "tokens": [
+                {
+                  "id": "tok-period",
+                  "text": "."
+                },
+                {
+                  "id": "tok-a",
+                  "text": "a"
+                },
+                {
+                  "id": "tok-visitor",
+                  "text": "visitor"
+                },
+                {
+                  "id": "tok-every",
+                  "text": "Every"
+                },
+                {
+                  "id": "tok-receives",
+                  "text": "receives"
+                },
+                {
+                  "id": "tok-badge",
+                  "text": "badge"
+                }
+              ],
+              "orders": [
+                [
+                  "tok-every",
+                  "tok-visitor",
+                  "tok-receives",
+                  "tok-a",
+                  "tok-badge",
+                  "tok-period"
+                ]
+              ]
+            },
+            {
+              "id": "exercise.quant-every-day",
+              "concept_id": "concept.quant-every",
+              "kind": "true_false",
+              "prompt": "¿Verdadero o falso? En I feed the hens every day, every day se escribe en dos palabras.",
+              "explanation": "Every day expresa frecuencia. Everyday es un adjetivo de uso común delante de un sustantivo, como en everyday clothes.",
+              "hints": [
+                "Decide si describe la frecuencia o el tipo de objeto."
+              ],
+              "options": [
+                {
+                  "id": "true",
+                  "text": "Verdadero"
+                },
+                {
+                  "id": "false",
+                  "text": "Falso"
+                }
+              ],
+              "correct_option_id": "true",
+              "difficulty": "intermediate"
+            },
+            {
+              "id": "exercise.quant-indefinite-somebody",
+              "concept_id": "concept.quant-indefinite",
+              "kind": "gap",
+              "prompt": "Completa con un compuesto de some que signifique «alguien»: ___ left a notebook on my desk.",
+              "explanation": "Someone y somebody se refieren a una persona de identidad desconocida.",
+              "hints": [
+                "La persona no está identificada, pero dejó el cuaderno."
+              ],
+              "answer_scope": "fragment",
+              "answers": [
+                "Someone",
+                "Somebody"
+              ]
+            },
+            {
+              "id": "exercise.quant-indefinite-everywhere",
+              "concept_id": "concept.quant-indefinite",
+              "kind": "choice",
+              "prompt": "Registraste todos los rincones para encontrar la llave. Completa I looked ___ for the key.",
+              "explanation": "Everywhere abarca todos los lugares considerados. Somewhere solo indicaría algún lugar.",
+              "hints": [
+                "Necesitas un compuesto referido a lugares."
+              ],
+              "options": [
+                {
+                  "id": "op-everywhere",
+                  "text": "everywhere"
+                },
+                {
+                  "id": "op-everyone",
+                  "text": "everyone"
+                },
+                {
+                  "id": "op-everything",
+                  "text": "everything"
+                },
+                {
+                  "id": "op-somewhere",
+                  "text": "somewhere"
+                }
+              ],
+              "correct_option_id": "op-everywhere"
+            },
+            {
+              "id": "exercise.quant-indefinite-nothing",
+              "concept_id": "concept.quant-indefinite",
+              "kind": "transform",
+              "prompt": "Reescribe I didn’t hear anything como una sola oración con nothing. Conserva I y el verbo hear en el mismo tiempo.",
+              "explanation": "Nothing aporta la negación. Al quitar didn’t, el pasado vuelve al verbo principal: heard.",
+              "hints": [
+                "Pasa la marca de pasado del auxiliar al verbo."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "I heard nothing."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "advanced"
+            },
+            {
+              "id": "exercise.quant-indefinite-anybody",
+              "concept_id": "concept.quant-indefinite",
+              "kind": "correction",
+              "prompt": "Corrige el verbo para concordar con Anybody en Anybody are welcome to borrow a helmet. Conserva las demás palabras.",
+              "explanation": "Anybody, como sujeto, lleva verbo singular. Aquí expresa que cualquier persona puede participar.",
+              "hints": [
+                "Elige la forma singular de be."
+              ],
+              "answer_scope": "sentence",
+              "answers": [
+                "Anybody is welcome to borrow a helmet."
+              ],
+              "ignore_final_period": true,
+              "difficulty": "intermediate"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

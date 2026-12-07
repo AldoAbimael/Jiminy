@@ -1,0 +1,7 @@
+# Entorno observado y probado para la demostración Windows. No instala Python/Tk.
+# pyttsx3 es opcional: Windows dispone del respaldo System.Speech.
+customtkinter==6.0.0
+pillow==12.3.0
+pypdf==6.20.1
+darkdetect==0.8.0
+packaging==26.3

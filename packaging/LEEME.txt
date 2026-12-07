@@ -1,0 +1,29 @@
+JIMINY | Windows x64
+
+Extrae el ZIP por completo y abre Jiminy.exe con
+doble clic. Conserva junto al ejecutable la carpeta _internal y sus archivos.
+La aplicación funciona con su propio intérprete y bibliotecas.
+
+PROGRESO
+El programa guarda el perfil, preferencias, bóveda, catálogos editables,
+importaciones PDF, SQLite y registros en %LOCALAPPDATA%\EnglishFlow.
+Para exportar tu progreso, abre Configuración y usa Exportar progreso.
+Para restaurarlo, cierra Jiminy, respalda la carpeta de datos y copia
+el contenido de data/ del ZIP de progreso dentro de esa carpeta.
+El ZIP de progreso no es una copia de tus catálogos importados.
+
+CONTENIDO
+Jiminy usa la ruta histórica %LOCALAPPDATA%\EnglishFlow para conservar el
+progreso y los catálogos de instalaciones anteriores en la misma cuenta.
+Los catálogos de inicio solo se copian cuando falta su archivo de destino.
+
+Incluye seis temas de Gramática, 12 entradas de Vocabulario y 12 Verbos.
+La importación de PDF sigue disponible para ampliar el catálogo.
+
+PRONUNCIACIÓN
+Requiere una voz inglesa habilitada para System.Speech en Windows. Si no se
+encuentra una voz compatible, la aplicación muestra el mensaje del motor.
+Las demás funciones locales se pueden utilizar sin audio y sin Internet.
+
+Este ejecutable carece de firma digital. La carpeta Avisos contiene textos
+de licencia de componentes incluidos.

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "topic.pronouns",
+      "title": "Pronombres personales",
+      "lessons": [
+        {
+          "id": "lesson.subject-pronouns",
+          "title": "Pronombres de sujeto",
+          "difficulty": "beginner",
+          "concepts": [
+            {
+              "id": "concept.subject-they",
+              "title": "They como sujeto",
+              "explanation": "En este ejemplo, they sustituye al grupo de personas del que hablamos.",
+              "rules": ["Usa they como sujeto y are como forma de to be en esta oración."],
+              "examples": [{"en": "They are ready.", "es": "Están listos."}],
+              "exceptions": ["They también puede referirse a una sola persona."],
+              "common_errors": [
+                {"incorrect": "Them are ready.", "correction": "They are ready."}
+              ]
+            }
+          ],
+          "exercises": [
+            {
+              "id": "exercise.subject-they-ready",
+              "concept_id": "concept.subject-they",
+              "kind": "transform",
+              "prompt": "Sustituye el sujeto de «The volunteers are ready.» por un pronombre y escribe la oración completa.",
+              "answer_scope": "sentence",
+              "answers": ["They are ready.", "They're ready."],
+              "hints": ["The volunteers se refiere a un grupo."],
+              "explanation": "They sustituye a the volunteers y they're es la contracción de they are."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
